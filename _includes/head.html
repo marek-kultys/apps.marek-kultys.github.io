@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="title" content="{{ page.title | default: site.data.mk.title }}">
+<meta name="description" content="{{ page.description | default: site.data.mk.description }}">
+<meta name="author" content="{{ site.data.mk.name }}">
+
+{% include favicon.html %}
+{% include social-media-cards.html %}
+
+{% comment %}
+  The design comes from the main site's compiled stylesheet, linked rather than copied.
+  Restyle marekkultys.com and this site follows on its next page load, with nothing to
+  re-copy. marekkultys.com sends `access-control-allow-origin: *`, so the cross-origin
+  load needs no configuration at either end.
+{% endcomment %}
+<link href="{{ site.data.mk.home }}/css/styles.css" rel="stylesheet">

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>{{ page.title | default: site.data.mk.title }}</title>
+      {% include head.html %}
+   </head>
+
+   <body>
+      <div class="outer-container">
+         <main>
+            {% include header.html %}
+            {% include divider.html %}
+            <article>
+               {{ content }}
+            </article>
+         </main>
+         <footer>
+            {% include footer.html %}
+         </footer>
+      </div>
+   </body>
+</html>

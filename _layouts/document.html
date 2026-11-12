@@ -1,0 +1,16 @@
+---
+# A reading page: one column of prose in the main site's type. Used by pages whose body is
+# Markdown, including the privacy notice generated from the SwimCharts repository.
+#
+# `compact: true` in a page's front matter adds the main site's `appendix` class, which drops
+# the body size from 1.5em to 1.32em — useful if a document ever runs long enough to want it.
+layout: main
+---
+<link href="/css/document.css" rel="stylesheet">
+<section class="document">
+   <div class="container{% if page.compact %} appendix{% endif %}">
+      <div class="container-two-thirds shift">
+         {{ content }}
+      </div>
+   </div>
+</section>

@@ -1,0 +1,19 @@
+---
+layout: main
+title: Apps by Marek Kultys
+headline: Apps I am building
+description: Apps designed and built by Marek Kultys.
+---
+<section>
+   <div class="container">
+      <div class="container-two-thirds shift">
+         {% for app in site.data.apps %}
+         <div class="entry">
+            <h3><a href="{{ app.link }}">{{ app.name }}</a></h3>
+            {% if app.status %}<h4>{{ app.status }}</h4>{% endif %}
+            <p>{{ app.summary }}</p>
+         </div>
+         {% endfor %}
+      </div>
+   </div>
+</section>

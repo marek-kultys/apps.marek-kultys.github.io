@@ -38,10 +38,11 @@ image-and-caption markup — image in `container-two-thirds shift`, caption in
 
 Two things about the files, because the site stretches every image to the width of its column:
 
-- **The Apple Watch shots sit at the left of a transparent canvas twice their own width.** A
-  watch screen is only 368 px across, and stretched to the full column it goes soft. On a wider
-  canvas the file fills the column while the watch itself is drawn at about half of it, which is
-  twice life size and still sharp.
+- **Each shot sits at the left of a transparent canvas wider than the device.** That is how a
+  screen is sized on the page without a style: the file fills the column, as every image here
+  does, and the device inside it takes the share of the column the canvas gives it — half for
+  the Watch, three fifths for the phone. It also keeps the Watch sharp, since its screen is only
+  368 px across and would go soft stretched to the full column.
 - **They are PNGs.** The phone shots are around 700 KB each, which is more than the pictures on
   marekkultys.com, because a blurred photographic background is the one thing PNG compresses
   badly. Reducing the colours posterises the water into contour lines, so the choice is PNG at

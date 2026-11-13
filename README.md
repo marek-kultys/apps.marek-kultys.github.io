@@ -49,15 +49,23 @@ called.
 
 ### The device bodies
 
-Drawn, not photographed, by `tools/device-chrome.py` in the SwimCharts repository. Every
-measurement in it comes from the real hardware rather than from taste: each device's screen is a
-known pixel size at a known pixel density, so millimetres convert straight into screenshot pixels
-and the bezel, the case and the buttons land where they land.
+Drawn, not photographed, by `tools/device-chrome.py` in the SwimCharts repository. Every number in
+it is a measurement rather than a judgement, and the file says where each one comes from.
 
-Two devices are defined — **Apple Watch Series 6 44mm** and **iPhone 16** — and the screenshots are
-captured on simulators of exactly those, so the picture inside the body is the right shape for it.
-Adding another means adding its screen size, its pixel density, its case size in millimetres and
-its corner radius; nothing else.
+The **Apple Watch Series 6** case is measured off Apple's own artwork for that exact watch, which
+ships inside Xcode at `/Library/Developer/DeviceKit/Chrome/watch2b.devicechrome` and is what the
+Simulator draws around the screen. Its layout file gives the bezel, the case corner, and the
+length, thickness and height of both the Digital Crown and the side button. None of it is
+eyeballed, and the artwork itself is not copied — only the dimensions are.
+
+The **iPhone 16** has no equivalent in Xcode for that model, so its case corner is taken
+concentric with the screen's: the radius of one is the radius of the other plus the bezel between
+them. That is how Apple draws a case, and it lands within a few percent of what the Watch's own
+measured numbers turn out to be, which is the check that it is right.
+
+Screenshots are captured on simulators of exactly those two devices, so the picture inside the
+body is the right shape for it. Adding another device means adding its screen size, its bezel, its
+case corner and its buttons — four measurements, nothing drawn by eye.
 
 ### The still ones are PNGs
 

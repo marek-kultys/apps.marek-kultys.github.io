@@ -94,6 +94,28 @@ the corners would be square and the canvas could not size it — and because a `
 sized by `img { width: 100% }`, so it would need a style of its own, which is the thing this site
 avoids.
 
+## The app icon and the App Store line
+
+The line at the top of the SwimCharts page is an icon and the words *Get SwimCharts on Apple's
+App Store*, both linking to the same place. **That place is one line of front matter**:
+`app_store:` in `swimcharts/index.html`. It is empty until the app is on sale, so the link
+currently goes nowhere; filling that line in is the whole change.
+
+The icon is drawn by `tools/site-app-icon.py` in the SwimCharts repository from the icon the app
+actually ships, so the page cannot show one the App Store does not. Two numbers in it are
+measurements:
+
+- **The corner.** The artwork is a plain square, because iOS applies the icon shape itself. Apple's
+  corner is *continuous*, not circular — it leaves the straight side earlier and meets it more
+  gently — so the shape was fitted to Apple's own curve rather than rounded off with a circle. It
+  lands within a pixel of it at full size.
+- **The canvas.** The icon sits at the left of a canvas three times its width, so it draws at a
+  third of the column it is in: about 110 px beside the heading on a wide screen, and the same
+  again on a phone, where that column is the full width. Same trick as the screenshots, and for the
+  same reason — nothing here sets an image size.
+
+Re-run the tool if the app icon changes.
+
 ## The SwimCharts reading pages are generated
 
 `swimcharts/privacy/index.md` and `swimcharts/guide/index.md` are **written by a script and must

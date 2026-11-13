@@ -94,19 +94,21 @@ the corners would be square and the canvas could not size it — and because a `
 sized by `img { width: 100% }`, so it would need a style of its own, which is the thing this site
 avoids.
 
-## The SwimCharts privacy notice is generated
+## The SwimCharts reading pages are generated
 
-`swimcharts/privacy/index.md` is **written by a script and must not be edited here.** Its source
-is `PRIVACY.md` in the SwimCharts repository, which is also the source of the same page inside
-the app. To change the policy:
+`swimcharts/privacy/index.md` and `swimcharts/guide/index.md` are **written by a script and must
+not be edited here.** Their sources are `PRIVACY.md` and `GUIDE.md` in the SwimCharts repository,
+which are also the sources of the same two pages inside the app. To change either:
 
-1. Edit `PRIVACY.md` in the SwimCharts repository.
-2. Paste the section below its `---` rule into `PrivacyNotice.markdown`, and run `./verify.sh`.
-3. Run `./tools/publish-site.sh`, which rewrites the page here.
+1. Edit the document in the SwimCharts repository.
+2. Paste the section below its `---` rule into the matching constant in the app
+   (`PrivacyNotice.markdown` or `UserGuide.markdown`), and run `./verify.sh`.
+3. Run `./tools/publish-site.sh`, which rewrites both pages here.
 4. Review, commit, and merge to the publishing branch.
 
-The script refuses to publish if the document and the app disagree, so the website cannot
-promise something the app in someone's pocket does not do.
+The script refuses to publish a page the app does not carry, so the website cannot promise
+something the app in someone's pocket does not do. One document failing stops the whole run, so
+the two pages can never be half-published against each other.
 
 ## Running it locally
 

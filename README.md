@@ -13,10 +13,15 @@ Every page loads the compiled stylesheet from `marekkultys.com/css/styles.css`. 
 the colours, the column widths and the type scale all come from there, so restyling the main
 site restyles this one, and there is no second copy of the CSS to keep in step.
 
-`css/document.css` is the only local stylesheet. It adds heading margins for long reading
-pages, which the main stylesheet has no reason to define — on marekkultys.com an `h2` only ever
-appears alone in the header column. It defines spacing and nothing else. Keep it that way: a
-colour or a font size here would be a second opinion about the design, and the two would drift.
+Two local stylesheets exist, and both add only what the main stylesheet has no reason to
+define. `css/document.css` gives headings their margins on long reading pages — on
+marekkultys.com an `h2` only ever appears alone in the header column, with nothing beneath it to
+clear. `css/screens.css` lays out the rows of screenshots and sets the captions, which
+marekkultys.com has none of. Each is loaded only by the pages that need it: the document layout
+links the first, and any page can name one in its front matter with `stylesheet:`.
+
+Keep both files to layout. A colour or a font size in either would be a second opinion about
+the design, and the two would drift.
 
 There is no analytics on this site and no third-party script of any kind.
 
@@ -27,6 +32,18 @@ There is no analytics on this site and no third-party script of any kind.
 
 A page one level below an app sets `parent_name` and `parent_link` too, which adds that step to
 the breadcrumb.
+
+## Screenshots
+
+They live beside the page that shows them — `swimcharts/img/` — as WebP, which is a seventh of
+the size of the same picture as a PNG and is what every browser since 2020 reads. Each one is
+captured from the simulator at the device's own pixel size, and the phone shots are halved to
+600 px wide, so none of them is ever drawn larger than it was taken.
+
+Give every `img` a `width` and `height` so the page does not jump while they load, and an `alt`
+that says what the screen shows rather than what it is called. The row markup is
+`.shots` + `.shots-watch` / `.shots-phone`, and the page must name `stylesheet: /css/screens.css`
+in its front matter.
 
 ## The SwimCharts privacy notice is generated
 

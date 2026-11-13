@@ -1,0 +1,57 @@
+/*
+   Screenshot rows — layout only.
+
+   Same rule as css/document.css: the main site's stylesheet is the design, and this file adds
+   only what that sheet has no reason to define. It knows nothing about screenshots, so what is
+   here is how a row of them is laid out and how a caption is set. Nothing else belongs here —
+   a colour or a type size would be a second opinion about the design, and the two would drift.
+
+   Two things are inherited rather than restated: `img { width: 100% }` from the shared sheet,
+   which makes each shot fill the figure, so the figure's width is the only size set here; and
+   Barlow and #000032, which the shared sheet gives to p and h1–h5 but not to figcaption,
+   because marekkultys.com has no captions.
+
+   Scoped to .shots so it cannot reach any other page.
+*/
+
+.shots-heading {
+   margin-top: 1.66em;
+   margin-bottom: 0.66em;
+}
+
+.shots {
+   display: flex;
+   flex-wrap: wrap;
+   align-items: flex-start;
+   gap: 1.2em 1.6em;
+   margin-bottom: 1.6em;
+}
+
+.shots:last-child {
+   margin-bottom: 0;
+}
+
+.shots figure {
+   margin: 0;
+   /* Side by side at every width: the basis keeps the pair on one line on a phone, and the
+      max-width stops a shot being drawn larger than it was captured. */
+   flex: 1 1 40%;
+   min-width: 0;
+}
+
+.shots img {
+   display: block;
+   height: auto;
+}
+
+.shots-watch figure { max-width: 208px; }
+.shots-phone figure { max-width: 240px; }
+
+.shots figcaption {
+   font-family: 'Barlow', sans-serif;
+   color: #000032;
+   font-weight: 400;
+   font-size: 0.9em;
+   line-height: 1.4em;
+   margin-top: 0.66em;
+}

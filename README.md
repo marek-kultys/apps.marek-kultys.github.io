@@ -36,23 +36,36 @@ They live beside the page that shows them, in `swimcharts/img/`, and they use th
 image-and-caption markup — image in `container-two-thirds shift`, caption in
 `container-one-third shift-back`, exactly as the case studies do.
 
-Two things about the files, because the site stretches every image to the width of its column:
+Each shot sits at the left of a transparent canvas wider than the device. That is how a screen is
+sized on the page without a style: the file fills the column, as every image here does, and the
+device inside it takes the share of the column the canvas gives it — half for the Watch, three
+fifths for the phone. It also keeps the Watch sharp, since its screen is only 368 px across and
+would go soft stretched to the full column.
 
-- **Each shot sits at the left of a transparent canvas wider than the device.** That is how a
-  screen is sized on the page without a style: the file fills the column, as every image here
-  does, and the device inside it takes the share of the column the canvas gives it — half for
-  the Watch, three fifths for the phone. It also keeps the Watch sharp, since its screen is only
-  368 px across and would go soft stretched to the full column.
-- **They are PNGs.** The phone shots are around 700 KB each, which is more than the pictures on
-  marekkultys.com, because a blurred photographic background is the one thing PNG compresses
-  badly. Reducing the colours posterises the water into contour lines, so the choice is PNG at
-  this size or JPG without the rounded corners.
+**Do not give an `img` a `width` or `height` attribute.** They are presentational hints, and since
+the main stylesheet sets `width` but not `height`, only the height hint survives — the picture is
+then drawn at its full pixel height in a column a fraction of its pixel width, which stretches it.
+Give each one `loading="lazy"` and an `alt` that says what the screen shows rather than what it is
+called.
 
-**Do not give an `img` a `width` or `height` attribute.** They are presentational hints, and
-since the main stylesheet sets `width` but not `height`, only the height hint survives — the
-picture is then drawn at its full pixel height in a column a fraction of its pixel width, which
-stretches it. Give each one `loading="lazy"` and an `alt` that says what the screen shows rather
-than what it is called.
+### The still ones are PNGs
+
+Around 700 KB for a phone screen, which is more than the pictures on marekkultys.com, because a
+blurred photographic background is the one thing PNG compresses badly. Reducing the colours
+posterises the water into contour lines, so the choice is PNG at this size or JPG without the
+rounded corners.
+
+### The moving ones are GIFs
+
+One per device, showing the pool background actually moving. Each is 36 frames spanning the
+background's own 7.1-second loop, so it repeats without a jump, at 64 colours and no dithering —
+dithering looks no better here and doubles the file.
+
+They are 1.3 MB for the Watch and 1.8 MB for the phone, and that is simply what a moving
+photograph costs in a format from 1989. Two things keep them in hand, and both are worth knowing
+before changing them: **colours above 64** and **dithering** each cost far more than they return,
+and the phone's is drawn at 360 px rather than the device's full 1206, because at the size it is
+shown nobody can tell. If they ever need to be smaller, drop frames before anything else.
 
 ## The SwimCharts privacy notice is generated
 

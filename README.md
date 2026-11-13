@@ -13,12 +13,19 @@ Every page loads the compiled stylesheet from `marekkultys.com/css/styles.css`. 
 the colours, the column widths and the type scale all come from there, so restyling the main
 site restyles this one, and there is no second copy of the CSS to keep in step.
 
-There is no local stylesheet, and there should not be one. Everything on these pages uses a
-class the main site already defines: `container-two-thirds shift` and `container-one-third
-shift-back` for the column pair, `block-margin` and `caption-margin` for the spacing around an
-image and its caption, `caption` for the caption itself, `shadow` for the drop shadow, and
-`entry` for a page of running text, which is what a post on marekkultys.com uses. A rule written
-here would be a second opinion about the design, and the two would drift.
+Almost everything on these pages uses a class the main site already defines:
+`container-two-thirds shift` and `container-one-third shift-back` for the column pair,
+`block-margin` and `caption-margin` for the spacing around an image and its caption, `caption`
+for the caption itself, `shadow` for the drop shadow, and `entry` for a page of running text,
+which is what a post on marekkultys.com uses. **Reach for one of those before writing a rule
+here**: a rule written here is a second opinion about the design, and the two then drift.
+
+There is **one** local stylesheet, `css/app-store-button.css`, and the test it had to pass was
+that it could not be built from the main site's classes — nothing there draws a rounded box with
+a shadow. It holds that one component and says nothing about type or colour, so the words inside
+the button still take their typeface, size, weight and ink from the main site and still follow it
+when it changes. A page opts in through `stylesheet:` in its front matter, so only the SwimCharts
+page loads it; every other page still loads exactly one stylesheet.
 
 There is no analytics on this site and no third-party script of any kind.
 
@@ -94,29 +101,26 @@ the corners would be square and the canvas could not size it — and because a `
 sized by `img { width: 100% }`, so it would need a style of its own, which is the thing this site
 avoids.
 
-## The app icon and the App Store line
+## The App Store button
 
-The top of the SwimCharts page carries the app's icon with the words *Get SwimCharts on Apple's
-App Store* under it, both in the main column with everything else on the page, and both linking to
-the same place. **That place is one line of front matter**: `app_store:` in
-`swimcharts/index.html`. It is empty until the app is on sale, so the link currently goes
-nowhere; filling that line in is the whole change.
+The top of the SwimCharts page is a button: the app's icon and the words *Get SwimCharts on
+Apple's App Store* in a white rounded box, in the main column with everything else. The whole box
+is the link, so there is one link rather than two next to each other.
 
-The icon is drawn by `tools/site-app-icon.py` in the SwimCharts repository from the icon the app
-actually ships, so the page cannot show one the App Store does not. Two numbers in it are
-measurements:
+**Where it points is one line of front matter**: `app_store:` in `swimcharts/index.html`. It is
+empty until the app is on sale, so the button currently goes nowhere; filling that line in is the
+whole change.
 
-- **The corner.** The artwork is a plain square, because iOS applies the icon shape itself. Apple's
-  corner is *continuous*, not circular — it leaves the straight side earlier and meets it more
-  gently — so the shape was fitted to Apple's own curve rather than rounded off with a circle. It
-  lands within a pixel of it at full size.
-- **The canvas.** The icon sits at the left of a canvas five times its width, so it draws at a
-  fifth of the column it is in: about 120 px on a wide screen and a little under 70 px on a phone,
-  where that column is the full width. Same trick as the screenshots, and for the same reason —
-  nothing here sets an image size. Change `CANVAS_SHARE` in the tool to make the icon bigger or
-  smaller; nothing on the page needs touching.
+The box is the one component with a local stylesheet (above). The icon inside it is drawn by
+`tools/site-app-icon.py` in the SwimCharts repository from the icon the app actually ships, so the
+page cannot show one the App Store does not. The corner is the one number in it worth keeping: the
+artwork is a plain square, because iOS applies the icon shape itself, and Apple's corner is
+*continuous* rather than circular — it leaves the straight side earlier and meets it more gently.
+The shape here was fitted to Apple's own curve rather than rounded off with a circle, and lands
+within a pixel of it at full size.
 
-Re-run the tool if the app icon changes.
+Unlike the screenshots, the icon is not sized by a canvas: the button's stylesheet sets its size,
+so the file is a plain square. Re-run the tool if the app icon changes.
 
 ## The SwimCharts reading pages are generated
 

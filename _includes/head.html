@@ -15,3 +15,10 @@
   load needs no configuration at either end.
 {% endcomment %}
 <link href="{{ site.data.mk.home }}/css/styles.css" rel="stylesheet">
+
+{% comment %}
+  A page can ask for one more sheet, for something the main site has no class for.
+  Today that is the App Store button and nothing else. Anything that could be built
+  from the main site's own classes belongs there, not here.
+{% endcomment %}
+{% if page.stylesheet %}<link href="{{ page.stylesheet }}" rel="stylesheet">{% endif %}

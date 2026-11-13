@@ -58,6 +58,11 @@ Simulator draws around the screen. Its layout file gives the bezel, the case cor
 length, thickness and height of both the Digital Crown and the side button. None of it is
 eyeballed, and the artwork itself is not copied — only the dimensions are.
 
+One number there is **not** a measurement: the Watch's bezel is half what Apple's artwork states,
+because at the size a watch is shown on this page the real border reads as a slab of black rather
+than as a case. It is tagged `CODE-OWNED:` in the tool with the reason, so that the next time the
+file is checked against Apple's artwork it is not quietly corrected back.
+
 The **iPhone 16** has no equivalent in Xcode for that model, so its case corner is taken
 concentric with the screen's: the radius of one is the radius of the other plus the bezel between
 them. That is how Apple draws a case, and it lands within a few percent of what the Watch's own

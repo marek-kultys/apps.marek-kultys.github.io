@@ -96,10 +96,11 @@ avoids.
 
 ## The app icon and the App Store line
 
-The line at the top of the SwimCharts page is an icon and the words *Get SwimCharts on Apple's
-App Store*, both linking to the same place. **That place is one line of front matter**:
-`app_store:` in `swimcharts/index.html`. It is empty until the app is on sale, so the link
-currently goes nowhere; filling that line in is the whole change.
+The top of the SwimCharts page carries the app's icon with the words *Get SwimCharts on Apple's
+App Store* under it, both in the main column with everything else on the page, and both linking to
+the same place. **That place is one line of front matter**: `app_store:` in
+`swimcharts/index.html`. It is empty until the app is on sale, so the link currently goes
+nowhere; filling that line in is the whole change.
 
 The icon is drawn by `tools/site-app-icon.py` in the SwimCharts repository from the icon the app
 actually ships, so the page cannot show one the App Store does not. Two numbers in it are
@@ -109,10 +110,11 @@ measurements:
   corner is *continuous*, not circular — it leaves the straight side earlier and meets it more
   gently — so the shape was fitted to Apple's own curve rather than rounded off with a circle. It
   lands within a pixel of it at full size.
-- **The canvas.** The icon sits at the left of a canvas three times its width, so it draws at a
-  third of the column it is in: about 110 px beside the heading on a wide screen, and the same
-  again on a phone, where that column is the full width. Same trick as the screenshots, and for the
-  same reason — nothing here sets an image size.
+- **The canvas.** The icon sits at the left of a canvas five times its width, so it draws at a
+  fifth of the column it is in: about 120 px on a wide screen and a little under 70 px on a phone,
+  where that column is the full width. Same trick as the screenshots, and for the same reason —
+  nothing here sets an image size. Change `CANVAS_SHARE` in the tool to make the icon bigger or
+  smaller; nothing on the page needs touching.
 
 Re-run the tool if the app icon changes.
 

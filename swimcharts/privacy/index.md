@@ -4,9 +4,6 @@
 # Its body is the shipping half of PRIVACY.md in the SwimCharts repository, written here by
 # tools/publish-site.sh. Edit the policy there and run that script again; anything typed into
 # this file is overwritten and will not reach the app.
-#
-# `compact: true` would drop the body type from 1.5em to 1.32em, if the policy ever runs long
-# enough to want it.
 layout: document
 title: Apps by Marek Kultys | SwimCharts privacy notice
 headline: Privacy notice

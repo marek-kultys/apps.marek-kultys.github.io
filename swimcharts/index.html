@@ -3,7 +3,6 @@ layout: main
 title: Apps by Marek Kultys | SwimCharts
 headline: SwimCharts
 description: SwimCharts reads your swims from Apple Health and shows them as charts worth looking at, on Apple Watch and iPhone.
-stylesheet: /css/screens.css
 ---
 <section>
    <div class="container">
@@ -38,38 +37,64 @@ stylesheet: /css/screens.css
 
    <div class="container">
       <div class="container-two-thirds shift">
-         <h3 class="shots-heading">What it looks like</h3>
-
-         <div class="shots shots-watch">
-            <figure>
-               <img src="/swimcharts/img/watch-day-swim-styles.webp" width="416" height="496"
-                    alt="SwimCharts on Apple Watch showing today's swim styles: 15 lengths in total, with a bar split between breaststroke and kickboard.">
-               <figcaption>Apple Watch, today — the day's lengths split by stroke.</figcaption>
-            </figure>
-            <figure>
-               <img src="/swimcharts/img/watch-week-swolf.webp" width="416" height="496"
-                    alt="SwimCharts on Apple Watch showing last week's SWOLF scores as a floating bar for each day, the best day highlighted, with the week's mean below.">
-               <figcaption>
-                  Apple Watch, last week — each day's SWOLF from its best length to its worst,
-                  with a dot at the day's mean.
-               </figcaption>
-            </figure>
+         <div class="block-margin">
+            <img src="/swimcharts/img/watch-day-swim-styles.png" class="shadow" loading="lazy" alt="SwimCharts on Apple Watch showing the swim styles for one day: thirteen lengths in total, a bar divided into five coloured segments, and a legend naming kick, breaststroke, butterfly, freestyle and unknown.">
          </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               Apple Watch, one day's swim styles. Thirteen lengths in five different strokes, each
+               taking its share of the bar.
+            </h4>
+         </div>
+      </div>
+   </div>
 
-         <div class="shots shots-phone">
-            <figure>
-               <img src="/swimcharts/img/phone-day.webp" width="600" height="1304"
-                    alt="SwimCharts on iPhone showing today's swim: 375 metres, 24.7 minutes, a best SWOLF of 51.3, and the swim styles for 15 lengths.">
-               <figcaption>iPhone, today — all six reports, one after another.</figcaption>
-            </figure>
-            <figure>
-               <img src="/swimcharts/img/phone-month-distance.webp" width="600" height="1304"
-                    alt="SwimCharts on iPhone showing distance for every day of June 2026 as a bar chart, 4,000 metres in total, with the two best days highlighted.">
-               <figcaption>
-                  iPhone, June — distance for every day of the month, with the best days picked
-                  out.
-               </figcaption>
-            </figure>
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/swimcharts/img/watch-week-swolf.png" class="shadow" loading="lazy" alt="SwimCharts on Apple Watch showing last week's SWOLF scores, one floating bar per day, the best day highlighted, with the best day mean and the all-week mean beneath.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               Apple Watch, a week of SWOLF. Each bar runs from that day's best length to its worst,
+               with a dot where the day averaged out.
+            </h4>
+         </div>
+      </div>
+   </div>
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/swimcharts/img/phone-day.png" class="shadow" loading="lazy" alt="SwimCharts on iPhone showing one day: 375 metres, 24.7 minutes, a best SWOLF of 51.3, fifteen lengths by style, 302 strokes and 179 kilocalories.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               iPhone, a single day. All six reports at once, each with its total and the range the
+               day's lengths fell in.
+            </h4>
+         </div>
+      </div>
+   </div>
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/swimcharts/img/phone-month-distance.png" class="shadow" loading="lazy" alt="SwimCharts on iPhone showing distance for every day of June 2026 as a bar chart, 4,000 metres in total, with the two best days highlighted.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               iPhone, a whole month of distance. Every day of June, the days you did not swim
+               included, with the best two picked out.
+            </h4>
          </div>
       </div>
    </div>

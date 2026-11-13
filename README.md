@@ -13,15 +13,12 @@ Every page loads the compiled stylesheet from `marekkultys.com/css/styles.css`. 
 the colours, the column widths and the type scale all come from there, so restyling the main
 site restyles this one, and there is no second copy of the CSS to keep in step.
 
-Two local stylesheets exist, and both add only what the main stylesheet has no reason to
-define. `css/document.css` gives headings their margins on long reading pages — on
-marekkultys.com an `h2` only ever appears alone in the header column, with nothing beneath it to
-clear. `css/screens.css` lays out the rows of screenshots and sets the captions, which
-marekkultys.com has none of. Each is loaded only by the pages that need it: the document layout
-links the first, and any page can name one in its front matter with `stylesheet:`.
-
-Keep both files to layout. A colour or a font size in either would be a second opinion about
-the design, and the two would drift.
+There is no local stylesheet, and there should not be one. Everything on these pages uses a
+class the main site already defines: `container-two-thirds shift` and `container-one-third
+shift-back` for the column pair, `block-margin` and `caption-margin` for the spacing around an
+image and its caption, `caption` for the caption itself, `shadow` for the drop shadow, and
+`entry` for a page of running text, which is what a post on marekkultys.com uses. A rule written
+here would be a second opinion about the design, and the two would drift.
 
 There is no analytics on this site and no third-party script of any kind.
 
@@ -35,15 +32,26 @@ the breadcrumb.
 
 ## Screenshots
 
-They live beside the page that shows them — `swimcharts/img/` — as WebP, which is a seventh of
-the size of the same picture as a PNG and is what every browser since 2020 reads. Each one is
-captured from the simulator at the device's own pixel size, and the phone shots are halved to
-600 px wide, so none of them is ever drawn larger than it was taken.
+They live beside the page that shows them, in `swimcharts/img/`, and they use the main site's own
+image-and-caption markup — image in `container-two-thirds shift`, caption in
+`container-one-third shift-back`, exactly as the case studies do.
 
-Give every `img` a `width` and `height` so the page does not jump while they load, and an `alt`
-that says what the screen shows rather than what it is called. The row markup is
-`.shots` + `.shots-watch` / `.shots-phone`, and the page must name `stylesheet: /css/screens.css`
-in its front matter.
+Two things about the files, because the site stretches every image to the width of its column:
+
+- **The Apple Watch shots sit at the left of a transparent canvas twice their own width.** A
+  watch screen is only 368 px across, and stretched to the full column it goes soft. On a wider
+  canvas the file fills the column while the watch itself is drawn at about half of it, which is
+  twice life size and still sharp.
+- **They are PNGs.** The phone shots are around 700 KB each, which is more than the pictures on
+  marekkultys.com, because a blurred photographic background is the one thing PNG compresses
+  badly. Reducing the colours posterises the water into contour lines, so the choice is PNG at
+  this size or JPG without the rounded corners.
+
+**Do not give an `img` a `width` or `height` attribute.** They are presentational hints, and
+since the main stylesheet sets `width` but not `height`, only the height hint survives — the
+picture is then drawn at its full pixel height in a column a fraction of its pixel width, which
+stretches it. Give each one `loading="lazy"` and an `alt` that says what the screen shows rather
+than what it is called.
 
 ## The SwimCharts privacy notice is generated
 

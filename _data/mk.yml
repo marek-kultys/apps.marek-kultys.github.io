@@ -1,0 +1,11 @@
+# Who the site belongs to. Kept under the same key as the main site (site.data.mk)
+# so the includes copied from it need no rewriting.
+
+name: Marek Kultys
+author: Marek Kultys
+title: Apps by Marek Kultys
+description: Apps designed and built by Marek Kultys.
+
+url: https://apps.marekkultys.com
+home: https://marekkultys.com
+github: marek-kultys

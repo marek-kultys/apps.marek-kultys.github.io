@@ -1,0 +1,33 @@
+# apps.marekkultys.com — a catalogue of apps by Marek Kultys.
+#
+# Built by GitHub Pages natively: push to the publishing branch and the site rebuilds.
+# There is no build step to run and no Action to maintain.
+#
+# The look is NOT defined here. Every page links the compiled stylesheet from
+# marekkultys.com, so this site follows the main site's design automatically and
+# there is no second copy of the CSS to keep in step. See _includes/head.html.
+
+title: Apps by Marek Kultys
+url: "https://apps.marekkultys.com"
+
+destination: ./_site
+host: 0.0.0.0
+timezone: Europe/London
+
+encoding: UTF-8
+future: true
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, .bundle]
+
+# GitHub Pages build settings — these match the main site and cannot be changed.
+lsi: false
+safe: true
+source: .
+incremental: false
+highlighter: rouge

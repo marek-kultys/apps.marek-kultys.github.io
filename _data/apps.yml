@@ -1,0 +1,11 @@
+# The catalogue. The home page lists these in order, so adding an app is an entry
+# here plus a folder — no page to edit by hand.
+#
+# status: shown next to the name. Leave it out once an app is simply released.
+
+- name: SwimCharts
+  link: /swimcharts/
+  status: In development
+  summary: >
+    Reads your swims from Apple Health and shows them as charts worth looking at,
+    on Apple Watch and iPhone. Designed for pool swimming.

@@ -1,0 +1,25 @@
+{% comment %}
+  A breadcrumb in the main site's own shape: the name in h1, the trail in `backlink`,
+  and the page's own heading in h2 beside it.
+
+  Pages set `headline` in their front matter. A page one level below an app also sets
+  `parent_name` and `parent_link`, which adds that step to the trail.
+{% endcomment %}
+<div class="container">
+   <div class="container-one-third">
+      <h1>
+         <a class="mutedlink" href="{{ site.data.mk.home }}">{{ site.data.mk.name }}</a>
+         {% if page.url == "/" %}
+            <span class="backlink"> / Apps</span>
+         {% else %}
+            <span class="backlink"> / <a href="/">Apps</a></span>
+            {% if page.parent_name %}
+               <span class="backlink"> / <a href="{{ page.parent_link }}">{{ page.parent_name }}</a></span>
+            {% endif %}
+         {% endif %}
+      </h1>
+   </div>
+   <div class="container-two-thirds">
+      <h2>{{ page.headline }}</h2>
+   </div>
+</div>

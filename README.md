@@ -1,2 +1,99 @@
-# apps.marek-kultys.github.io
-Sub-domain from marekkultys.com dedicated to apps
+# apps.marekkultys.com
+
+A catalogue of the apps I build, and the pages each one needs in public.
+
+Jekyll, the same as [marekkultys.com](https://marekkultys.com). GitHub Pages builds it natively:
+push to the publishing branch and the site rebuilds. Nothing to run, no Action to maintain.
+
+## The design is linked, not copied
+
+Every page loads the compiled stylesheet from `marekkultys.com/css/styles.css` — typeface,
+colours, column widths, type scale. Restyle the main site and this one follows.
+
+**Use its classes rather than writing a rule here**, or the two will drift:
+`container-two-thirds shift` with `container-one-third shift-back` for the column pair,
+`block-margin` and `caption-margin` around an image and its caption, `caption`, `shadow`,
+`image-link` for a linked image, and `entry` for a page of running text.
+
+There is one local stylesheet, `css/app-store.css`, for the two things on the SwimCharts page
+that no main-site class can do. A page opts in with `stylesheet:` in its front matter, so every
+other page still loads exactly one stylesheet.
+
+No analytics, and no third-party script of any kind.
+
+## Adding an app
+
+1. Add an entry to `_data/apps.yml` — the home page lists them in order.
+2. Add `<name>/index.html` with `layout: main` and a `headline` in its front matter.
+
+A page one level below an app also sets `parent_name` and `parent_link`, which adds that step to
+the breadcrumb.
+
+## Images
+
+They live beside the page that shows them, in `swimcharts/img/`.
+
+**Never give an `img` a `width` or `height` attribute.** They are presentational hints, and the
+main stylesheet sets `width` but not `height` — so only the height hint survives and the picture
+is drawn at its full pixel height in a narrow column, stretched. Give each one `loading="lazy"`
+and an `alt` saying what it shows.
+
+Size a picture by the transparent canvas it sits on, not by a style: the file fills the column,
+and the artwork inside takes the share of the column the canvas gives it. The screenshots use
+this — half the column for the Watch, three fifths for the phone.
+
+The device bodies around the screenshots are drawn by `tools/device-chrome.py` in the SwimCharts
+repository, which says where each measurement comes from. Screenshots are captured on Apple Watch
+Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
+
+Stills are PNG and the moving ones are animated WebP, because both need the transparent canvas and
+the rounded corners. GIF was tried and banded the water; H.264 has no transparency at all.
+
+## The App Store links
+
+**One line of front matter feeds both**: `app_store:` in `swimcharts/index.html`, empty until the
+app is on sale.
+
+At the top is our own button — the app icon and the words, in a rounded box. The icon comes from
+`tools/site-app-icon.py` in the SwimCharts repository, which reads the icon the app actually ships
+and applies Apple's icon shape to it. Re-run it if the icon changes.
+
+At the bottom of the page is Apple's *Download on the App Store* badge.
+`swimcharts/img/app-store-badge.svg` is their file byte for byte, from their
+[marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/). **Don't edit
+it**, and keep to the rules there, since nothing checks them: at least 40 px tall, clear space
+around it of a quarter its height, one badge per layout, and never the Apple logo standing in for
+the word Apple. The stylesheet sets its size and nothing else.
+
+## The SwimCharts reading pages are generated
+
+`swimcharts/privacy/index.md` and `swimcharts/guide/index.md` are **written by a script and must
+not be edited here.** Their sources are `PRIVACY.md` and `GUIDE.md` in the SwimCharts repository,
+which are also the sources of the same two pages inside the app. To change either:
+
+1. Edit the document in the SwimCharts repository.
+2. Paste the section below its `---` rule into the matching constant in the app
+   (`PrivacyNotice.markdown` or `UserGuide.markdown`), and run `./verify.sh`.
+3. Run `./tools/publish-site.sh`, which rewrites both pages here.
+4. Review, commit, and merge to the publishing branch.
+
+The script refuses to publish a page the app does not carry, so the site cannot promise something
+the app in someone's pocket does not do.
+
+## Running it locally
+
+```
+bundle install
+bundle exec jekyll serve
+```
+
+## First-time setup (done once)
+
+In this order — pointing DNS before claiming the domain lets someone else host a site on the
+subdomain:
+
+1. Settings → Pages → Source: the publishing branch.
+2. Settings → Pages → Custom domain: `apps.marekkultys.com`. **Save before touching DNS.**
+3. At the DNS provider: a CNAME record, `apps` → `marek-kultys.github.io` (the user domain, not
+   this repository's name).
+4. Once the certificate issues, tick Enforce HTTPS.

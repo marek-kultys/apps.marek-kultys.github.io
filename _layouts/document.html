@@ -1,0 +1,16 @@
+---
+# A reading page: one column of prose, laid out exactly as a post on marekkultys.com is —
+# `container-two-thirds shift` with the body inside `entry`, which is where the main site puts
+# long text. Nothing is added to it. Used by pages whose body is Markdown, including the privacy
+# notice generated from the SwimCharts repository.
+layout: main
+---
+<section>
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="entry">
+            {{ content }}
+         </div>
+      </div>
+   </div>
+</section>

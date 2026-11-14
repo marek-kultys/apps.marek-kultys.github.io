@@ -3,18 +3,18 @@ layout: main
 title: Apps by Marek Kultys | SwimCharts
 headline: SwimCharts
 description: SwimCharts reads your swims from Apple Health and shows them as charts worth looking at, on Apple Watch and iPhone.
-# The App Store address, once there is one. The button at the top of the page and the first
+# The App Store address, once there is one. The badge at the top of the page and the first
 # item in the list at the bottom both point here, so filling this one line in is the whole
 # change.
 app_store:
-stylesheet: /css/app-store-button.css
+stylesheet: /css/app-store.css
 ---
 <section>
    <div class="container">
       <div class="container-two-thirds shift">
          <a href="{{ page.app_store }}" class="app-store-button">
             <img src="/swimcharts/img/app-icon.png" alt="The SwimCharts app icon: deep blue bars of different lengths stacked down a sand-coloured square, one bar per length of a swim.">
-            <p>Get SwimCharts on Apple's App Store</p>
+            <p>Get SwimCharts on the App Store</p>
          </a>
       </div>
    </div>
@@ -121,7 +121,7 @@ stylesheet: /css/app-store-button.css
    <div class="container">
       <div class="container-two-thirds shift">
          <ol>
-            <li><a href="{{ page.app_store }}">Get on App Store</a></li>
+            <li><a href="{{ page.app_store }}" class="image-link"><img src="/swimcharts/img/app-store-badge.svg" class="app-store-badge" alt="Download on the App Store"></a></li>
             <li><a href="/swimcharts/guide/">User guide</a></li>
             <li><a href="/swimcharts/privacy/">Privacy notice</a></li>
             <li><a href="{{ site.data.mk.home }}/contact/">Contact developer</a></li>

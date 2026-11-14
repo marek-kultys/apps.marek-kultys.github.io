@@ -20,11 +20,11 @@ for the caption itself, `shadow` for the drop shadow, and `entry` for a page of 
 which is what a post on marekkultys.com uses. **Reach for one of those before writing a rule
 here**: a rule written here is a second opinion about the design, and the two then drift.
 
-There is **one** local stylesheet, `css/app-store-button.css`, and the test it had to pass was
-that it could not be built from the main site's classes — nothing there draws a rounded box with
-a shadow. It holds that one component and says nothing about type or colour, so the words inside
-the button still take their typeface, size, weight and ink from the main site and still follow it
-when it changes. A page opts in through `stylesheet:` in its front matter, so only the SwimCharts
+There is **one** local stylesheet, `css/app-store.css`, and the test a rule has to pass to get
+into it is that it could not be built from the main site's classes. It covers the two App Store
+links on the SwimCharts page: the button at the top, because nothing in the main sheet draws a
+rounded box with a shadow, and the size of Apple's badge, because the main sheet makes every image
+fill its column. A page opts in through `stylesheet:` in its front matter, so only the SwimCharts
 page loads it; every other page still loads exactly one stylesheet.
 
 There is no analytics on this site and no third-party script of any kind.
@@ -101,26 +101,49 @@ the corners would be square and the canvas could not size it — and because a `
 sized by `img { width: 100% }`, so it would need a style of its own, which is the thing this site
 avoids.
 
-## The App Store button
+## The two App Store links
 
-The top of the SwimCharts page is a button: the app's icon and the words *Get SwimCharts on
-Apple's App Store* in a white rounded box, in the main column with everything else. The whole box
-is the link, so there is one link rather than two next to each other.
+They both go to the same place, and **where that is lives on one line of front matter**:
+`app_store:` in `swimcharts/index.html`. It is empty until the app is on sale, so both currently
+go nowhere; filling that line in is the whole change.
 
-**Where it points is one line of front matter**: `app_store:` in `swimcharts/index.html`. The
-button and the first item in the list at the foot of the page both read it, so there is still only
-one address to fill in. It is empty until the app is on sale, so both currently go nowhere.
+### At the top: our own button
 
-The box is the one component with a local stylesheet (above). The icon inside it is drawn by
-`tools/site-app-icon.py` in the SwimCharts repository from the icon the app actually ships, so the
-page cannot show one the App Store does not. The corner is the one number in it worth keeping: the
-artwork is a plain square, because iOS applies the icon shape itself, and Apple's corner is
-*continuous* rather than circular — it leaves the straight side earlier and meets it more gently.
-The shape here was fitted to Apple's own curve rather than rounded off with a circle, and lands
-within a pixel of it at full size.
+The app's icon and the words *Get SwimCharts on the App Store* in a white rounded box, in the main
+column with everything else, with a rule under it. The whole box is the link, so there is one link
+rather than two side by side. Its shape and shadow are the local stylesheet's only real work; the
+words inside are an ordinary paragraph, so the typeface, size, weight and ink still come from the
+main site.
 
-Unlike the screenshots, the icon is not sized by a canvas: the button's stylesheet sets its size,
-so the file is a plain square. Re-run the tool if the app icon changes.
+The icon is drawn by `tools/site-app-icon.py` in the SwimCharts repository from the icon the app
+actually ships, so the page cannot show one the App Store does not. The corner is the number in it
+worth keeping: the artwork is a plain square, because iOS applies the icon shape itself, and
+Apple's corner is *continuous* rather than circular — it leaves the straight side earlier and meets
+it more gently. The shape here was fitted to Apple's own curve rather than rounded off with a
+circle, and lands within a pixel of it at full size. Unlike the screenshots it is not sized by a
+canvas: the stylesheet sets its size, so the file is a plain square. Re-run the tool if the app
+icon changes.
+
+### At the bottom: Apple's badge
+
+The first item in the list at the foot of the page is Apple's own *Download on the App Store*
+badge. `swimcharts/img/app-store-badge.svg` is Apple's file, byte for byte, taken from the artwork
+on their [marketing guidelines page](https://developer.apple.com/app-store/marketing/guidelines/).
+It is the preferred black badge in UK English. **Do not edit it** — the guidelines say to use only
+the badge Apple supplies, and not to modify, angle or animate it. That includes the grey border,
+which is part of the artwork, and it is why the badge has no hover state when the button above it
+does.
+
+The rest of the guidelines the page has to keep to, since nothing checks them:
+
+- **At least 40 px tall onscreen.** It is drawn at 234.4 × 78.3, which is the only thing the stylesheet
+  says about it.
+- **Clear space of a quarter of its height**, with nothing inside that space. Its margins leave
+  more than the list's own spacing would.
+- **Not the dominant artwork**, and **one badge per layout**. So it stays this size, and the button
+  at the top of the page is deliberately not a second Apple badge.
+- **Never the Apple logo in place of the word Apple**, and never the standalone Apple logo. Which
+  is why the button at the top spells out *App Store* rather than carrying the logo.
 
 ## The SwimCharts reading pages are generated
 

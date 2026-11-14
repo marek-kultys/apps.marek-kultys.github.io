@@ -14,76 +14,66 @@ description: How SwimCharts handles your health data. Your swim data never leave
 
 ## The short version
 
-SwimCharts reads your swim data from Apple Health. It keeps a small copy on your Apple Watch so your history survives, and shows it to you on your Watch and iPhone. That's all.
+SwimCharts reads your swims from Apple Health and shows them to you as charts. The Apple Watch app stores a copy, so your history stays available on the Watch. That is all it does.
 
-Your swim data never leaves your devices. Nothing is shared with anyone, the developer included. And SwimCharts never changes anything in Apple Health.
+Your swim data stays on your devices and is not exposed. SwimCharts does not change anything in Apple Health.
 
-## What SwimCharts reads
+## What it reads
 
-With your permission, SwimCharts reads three things from Apple Health and nothing else.
+With your permission, SwimCharts reads three things from Apple Health.
 
-- Swimming workouts. That means each recorded swim and everything in it: its length in time, its distance, the energy you burned, your stroke count, your lengths, your stroke styles and your SWOLF scores.
-- Swimming distance. Only the distances you typed into the Health app by hand, though — the ones with no workout behind them.
-- Swimming stroke count. Again, only the ones you typed in by hand.
+- Swimming workouts, and what is recorded in them: the distance, how long it took, the energy you burned, your strokes, your lengths, your stroke styles and your SWOLF scores.
+- Swimming distance entered in the Health app by hand.
+- Swimming stroke count entered by hand.
 
-SwimCharts does not read heart rate, location, routes, or any other health data. It doesn't ask for permissions it would never use.
+It does not read your heart rate, your location or other health data.
 
-You decide what it can read, in the Health app, at any time. There is a Health data access shortcut in SwimCharts' own Settings that takes you there.
+## What it writes
 
-The iPhone app reads your full swim history from Apple Health. That's how it can show you longer stretches of time. The Watch reads the recent data it still holds, plus its own Local Swim Archive, described below.
+Nothing. SwimCharts does not add, change or delete anything in Apple Health, and it does not write health data of any kind.
 
-SwimCharts only reads. It never writes to, edits, or deletes anything in Apple Health, under any circumstances.
+## What it stores
 
-## What SwimCharts stores
+The SwimCharts Apple Watch app stores a copy of the swim summaries it shows, so your history stays available on the Watch.
 
-Your Apple Watch only keeps recent Health data. Apple clears older records from the Watch to save space, and they stay in your iPhone's Health database.
+- The copy contains what the charts need, along with each swim's time zone and the reference number Apple Health uses for it, so each swim is dated correctly and can be distinguished from the others.
+- It is held in the app's own storage on the Watch, and remains there while SwimCharts is installed.
+- SwimCharts also stores a short record of that copy's activity, and a marker of how far through Health's changes it has read. Neither contains your swims.
 
-So that your history is still there on your wrist, SwimCharts keeps its own compact copy of the swim summaries it shows you. That copy is the Local Swim Archive.
+On the iPhone, SwimCharts reads Apple Health each time it needs data, and does not keep a separate copy of your swims. It stores these settings:
 
-- It holds only what the reports need: dates, distances, durations, stroke counts, energy, per-length details and SWOLF scores. It also holds two things you never see. One is the time zone each swim happened in, so the swim lands on the right day. The other is Apple Health's own reference number for it, so SwimCharts can tell one swim from another when Health updates it. Nothing else.
-- It stays for as long as SwimCharts is installed on your Watch. It is never trimmed or aged out.
-- It lives only on your Apple Watch, inside SwimCharts' own storage. It is encrypted at rest, and unreadable whenever your Watch is locked. An Apple Watch locks the moment it leaves your wrist, so that comes close to "readable only while you're wearing it". A lost or stolen Watch can't be read at all.
-- Your Watch keeps two small things alongside the archive. One is a short log of the archive's activity: when it saved, how many swims it holds, and any error. It keeps its 40 most recent entries, and it is protected exactly like the archive. The other is a marker from Apple Health, recording how far through Health's changes SwimCharts has read. That lets it ask only for what's new. Neither one contains your swims.
-- If the archive ever becomes unreadable, SwimCharts sets it aside intact. It does not write over it.
-- On your iPhone, SwimCharts reads your history from Apple Health each time. It keeps no separate copy of your swim data there. The Local Swim Archive is a Watch-only thing.
-- Your app settings are stored too: your default pool length, your record start date, and the dates on which you changed pool length. These are small preferences, held on your iPhone with Apple's standard app-settings storage. A copy of some of them is kept on your Watch.
-- Some of those settings travel from your iPhone to your Apple Watch. Your record start date goes across, so both devices show the same stretch of history. Your default pool length goes across with the dates you changed it, so your Watch can flag SWOLF scores from a different pool. Your choice of background and your choice of distance units go across too, so both screens look and read the same way. Those last two only change how things are shown. No stored or calculated figure changes with them.
-- One more thing travels with those settings: a yes-or-no answer to a single question, whether you have any swims recorded at all. Your Watch needs it. Apple only keeps recent Health data there, and without that answer a newly installed Watch app can't tell "you have no swims" from "your swims are on your iPhone". So what crosses is a date, a pool length with the dates it changed, two display preferences and a yes-or-no, all in one message. It is handed to Apple's own Watch-to-iPhone connection and goes nowhere else. No swim data itself is ever sent between your devices, not the date, distance, duration or count of any swim. And nothing is sent to anyone else.
+- Your default pool length, and the dates on which you changed it.
+- Your record start date.
+- Your distance units.
+- Your background image.
 
-## What never happens
+Some of these are passed to the Watch so both devices show the same thing, along with a yes or no for whether any swims are recorded at all. Without that, a newly installed Watch app cannot distinguish an empty history from one held on the iPhone. Swim data itself is not passed between the devices.
 
-- Your swim data never leaves your devices. SwimCharts makes no internet requests of any kind. There is no networking code in the app, no servers to reach, no cloud, no accounts and no sync service of its own. The only things that travel anywhere are the settings and the yes-or-no described above, between your own two devices.
-- No analytics, no tracking, no advertising, no crash reporting to anyone else.
-- No accounts, no sign-in, no email address.
-- Nobody can see your data, the developer included.
-- SwimCharts' App Store privacy label reads "Data Not Collected". That is the category Apple gives an app that gathers nothing about you at all. It is checked against the app's own code before every release.
+## What SwimCharts does not do
 
-## Why your iPhone may show SwimCharts using mobile data
+SwimCharts has no internet communication. It does not use analytics, tracking or advertising. Its App Store privacy label reads "Data Not Collected", and that is checked against the app's code before each release.
 
-Look at your iPhone's per-app mobile data figures, under Settings → Mobile Service → Mobile Data For Primary → Show All. You may find a small amount against SwimCharts, a few tens of kilobytes. There is also a Mobile Data switch for the app under Settings → Apps → SwimCharts.
+## Mobile data
 
-Both look like they contradict everything above. So here is the honest explanation, rather than a reassurance.
-
-SwimCharts still makes no internet requests. There is no networking code in it, nothing that contacts a server, and no way for your swim data to be sent anywhere. That isn't only read from the code. It has been measured. In testing, heavy use of the app registered zero mobile data.
-
-What the figure reflects is system housekeeping, not the app doing anything. iOS runs small jobs around every installed app, and it counts those bytes against the app they concern. That is why other offline-by-design apps on the same screen usually show a few tens of kilobytes too. None of it is SwimCharts communicating. None of it contains your data.
-
-The one message SwimCharts does send is your settings, from your iPhone to your Watch. That was tested for exactly this question. It registered zero mobile data and never used the internet. The direct link between the devices was cut, and a working internet route between them was proven live moments earlier. The setting still was not sent that way. It simply waited, and arrived the moment the direct link came back.
-
-Two things worth knowing.
-
-- The figure counts mobile data only, and it adds up over months. A small number there can cover a long period. It says nothing about Wi-Fi.
-- You can switch it off. Turn off Mobile Data for SwimCharts under Settings → Apps → SwimCharts and the app works exactly as before. A settings change just waits until your Watch and iPhone can reach each other again. The app always sends the current value rather than a backlog, so nothing is lost by waiting.
+Settings are passed from your iPhone to your Apple Watch using Apple's own device sync, and that may appear in your iPhone's per-app mobile data figures. Turning Mobile Data off for SwimCharts does not change how the app works.
 
 ## Your control
 
-- Granting and revoking access. You control SwimCharts' Health permissions in the Health app on your iPhone. Revoking access stops SwimCharts reading anything new.
-- Deleting a swim. Delete a swim in Apple Health, and SwimCharts removes it from your Watch's archive the next time you open the app there. On your iPhone it is simply gone. The iPhone reads Health directly.
-- One honest limitation. Apple's privacy design means an app can't tell that its access was revoked. A denied request just looks like no data. So swim summaries already in the Local Swim Archive stay on screen after you revoke access, until you delete the app.
-- Removing SwimCharts' own copy. Deleting the app removes the Local Swim Archive and your settings. They live only inside the app, so nothing of SwimCharts' is left behind. SwimCharts has no control that deletes anything, and that is deliberate. It only ever reads, and a delete button would sit oddly in an app that promises never to change your data. Your swims themselves live in Apple Health, where you recorded or added them. The Health app is where you add, edit or delete them.
+- You decide what SwimCharts can read, in the Health app, at any time.
+- You decide how far back it shows. Record start date in Settings sets the earliest day to display, on both devices. The whole history is shown until you choose otherwise.
+- Delete a swim in Apple Health and it is removed from SwimCharts too: from the iPhone immediately, and from the Watch's copy the next time the app is opened there.
+- One limitation worth stating. SwimCharts cannot detect that its access has been withdrawn. Swim summaries already copied to the Watch remain on screen until the app is deleted.
+- Deleting SwimCharts removes its copy and your settings.
+- SwimCharts has no delete control, by design. It only reads, so your swim records remain in Apple Health, which is where they are added, changed or deleted.
+
+## Responsibility
+
+SwimCharts is used at your own risk. The developer is not responsible for damage to your devices or for loss of data on them, including data held in Apple Health.
 
 ## Changes to this policy
 
-This policy is updated alongside the app whenever there is a change to what SwimCharts reads or stores.
+This policy may change as the app changes. The version and date below tell you which one you are reading.
 
-Version 0.22 — 23 October 2026.
+Questions about this policy can be sent to the developer at marek.kultys@gmail.com.
+
+Version 0.23 — 14 November 2026.

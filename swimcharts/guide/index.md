@@ -12,121 +12,129 @@ parent_link: /swimcharts/
 description: What SwimCharts shows you on Apple Watch and iPhone, and how to find your way around it.
 ---
 
-## What SwimCharts shows you
+## What you get
 
-SwimCharts opens on today's swimming. You get the same six reports on your Apple Watch and on your iPhone.
+SwimCharts opens on today's swimming. The same six reports are on your Apple Watch and your iPhone.
 
-- Distance — the distance you swam. Long swims switch to kilometres or miles.
-- Duration — your time in the water. A bar below it marks your fastest and slowest length. Your average time per length sits under that, in seconds.
-- SWOLF — your best score of the day. Lower means more efficient. The bar below marks your best and worst length. Your average sits under it.
-- Swim styles — the number of lengths you swam. The bar splits them by stroke, each stroke in its own colour.
+- Distance — how far you swam. Long swims switch to kilometres or miles.
+- Duration — your time in the water, with your fastest and slowest length, and your average.
+- SWOLF — your best score of the day, with your best and worst length, and your average. Lower is more efficient.
+- Swim styles — how many lengths you swam, split by stroke.
 - Energy burnt — the calories you burned.
-- Stroke count — the number of strokes you took. A bar marks your fastest and slowest length, and your average per length sits below. Kickboard lengths are left out. The Watch can't pick up a stroke rhythm for them.
+- Stroke count — how many strokes you took, with your fastest and slowest length, and your average. Kickboard lengths are left out, because the Watch can't read a rhythm for them.
 
-A pool video plays behind the reports.
+A pool video plays behind them.
 
 ## On your Apple Watch
 
-The Watch is for the short view. You get today and this week, right after a swim.
+The Watch is the short view: today, and this week.
 
 ### Getting around
 
-Swipe left and right to change report.
-
-Swipe up from a day to see the same report for the week. Swipe down to go back.
-
-Turn the Digital Crown to step back a day at a time, or a week at a time. The report name stays put while the dates scroll past it.
+- Swipe left or right to change report.
+- Swipe up to see the same report for the week. Swipe down to go back.
+- Turn the Digital Crown to step back a day at a time, or a week at a time.
 
 ### The week
 
-Each week report gives you one bar per day. Swim styles gives you a single bar split by stroke. Your best day is picked out in sand. The footer adds up or averages the week.
+- One bar per day. Swim styles gives you one bar, split by stroke.
+- Your best day is picked out in sand.
+- The footer adds up or averages the week.
+- The heading spells out the dates, like "25 – 31 May 2026".
 
-The heading spells the dates out, like "25 – 31 May 2026".
+### Why older swims disappear from your Watch
 
-### Why your Watch forgets older swims
+Your Watch holds only a few days of Health data, so SwimCharts keeps its own small copy of the swims it has shown you.
 
-Your Watch only keeps a few days of Health data. Anything older lives on your iPhone and is never copied across.
+A newly installed Watch app looks empty at first. It starts its record the day you install it, then fills out as you swim. Nothing is lost. Your full history is on your iPhone, and the Watch tells you so.
 
-So SwimCharts keeps its own small, encrypted copy of the swims it has shown you. It stays on your Watch and goes nowhere else.
-
-That is also why a newly installed Watch app looks empty at first. It starts its own record on the day you install it, then fills out as you swim. Nothing is lost. Your full history is on your iPhone, and the Watch tells you so instead of pretending the swims are gone.
-
-Delete a swim in Apple Health and it disappears from your Watch too.
+Delete a swim in Apple Health and it goes from your Watch too.
 
 ## On your iPhone
 
-Your iPhone is for the long view. You get any day in your history, and any month.
+Your iPhone is the long view: any day, and any month.
 
-### Your day on one screen
+### A day
 
-The Watch gives you one report at a time. Your iPhone gives you all six at once, and you scroll down through them. Same numbers, same bars.
+- All six reports at once. Scroll down through them.
+- Same numbers and bars as the Watch.
 
 ### Finding a day
 
-Tap the calendar button at the top left. Days you swam carry a small teal dot. Tap any day to open it. Tap Today to come back.
+- Tap the calendar button, top left.
+- Days you swam carry a small teal dot.
+- Tap a day to open it. Tap Today to come back.
 
-### Your month
+### A month
 
-Tap Month at the bottom. Each report becomes a bar for every day of the month. Your best day is picked out in sand.
-
-- Swipe left and right to change report.
-- Pull down at the top for the next month. Push up at the bottom for the one before. You can't go past this month.
-- Month opens on whichever month you last looked at in the calendar.
+- Tap Month at the bottom. Each report becomes a bar for every day.
+- Your best day is picked out in sand.
+- Swipe left or right to change report.
+- Pull down for the next month. Push up for the one before. You can't go past this month.
+- Month opens on whichever month you last looked at.
 
 ## Reading the charts
 
-### Days you didn't swim
+### Rest days
 
-Distance still reads 0 m on a rest day. Rest days count towards your averages, and it says so underneath. The other five reports show an empty state.
+Distance still reads 0 m. Rest days count towards your averages, and it says so underneath. The other five reports show an empty state.
 
-### What the dots mean
+### Dots instead of bars
 
-Where there is no bar you get a dot instead. Its size tells you why.
+Where there is no bar you get a dot. Its size tells you why.
 
-- A small dot means you didn't swim.
-- A full-size dot means you did swim, but this report has nothing for it. A distance you typed into Health by hand has no duration, strokes or SWOLF behind it.
+- A small dot — you didn't swim.
+- A full-size dot — you swam, but this report has nothing for it. A distance you typed into Health by hand has no duration, strokes or SWOLF behind it.
 
-The wording follows the same idea. "No swim data" means you didn't swim. "Not recorded" means you swam, but this particular thing wasn't measured.
+The wording follows the same idea.
+
+- No swim data — you didn't swim.
+- Not recorded — you swam, but this wasn't measured.
 
 ### Swim styles
 
-Legends use the short names: Free, Back, Breast, Fly, Kick.
+Legends use short names: Free, Back, Breast, Fly, Kick.
 
-Unknown is a length your Watch couldn't identify. It's drawn dark. Nobody swims a stroke called Unknown.
+- Unknown — a length your Watch couldn't identify. It's drawn dark.
+- No style — a distance you entered by hand, in pale white. There are no strokes behind it.
 
-No style, in pale white, is distance you entered by hand. There are no strokes behind it. On a day that mixes a recorded swim with a typed-in distance, the bar shows you which part is which.
+On a day that mixes a recorded swim with a typed-in distance, the bar shows you which part is which.
 
 ### SWOLF and pool length
 
-SWOLF only compares fairly within one pool size. A length of a 50 m pool scores about double a 25 m one. So when you swim somewhere other than your usual pool, SwimCharts flags it instead of converting it.
+SWOLF only compares fairly within one pool size. A length of a 50 m pool scores about double a 25 m one.
+
+So when you swim somewhere other than your usual pool, SwimCharts flags it instead of converting it.
 
 - That day's SWOLF gets an asterisk.
 - The report names the other pools, like "\* 20 m and 100 yd pools".
-- Weekly and monthly averages get an asterisk too. They mix pools.
+- Weekly and monthly averages get an asterisk too, because they mix pools.
 
-Your scores are never altered. The asterisk only tells you when a difference might be the pool rather than you. Your Watch learns your usual pool length from your iPhone. Until it has, it flags nothing.
+Your scores are not altered. The asterisk only says a difference might be the pool rather than you.
+
+Your Watch learns your usual pool length from your iPhone. Until it has, it flags nothing.
 
 SWOLF bars run from your best length to your worst, with a dot at that day's average. The report leads with your best day.
 
 ## Settings
 
-Tap the gear button at the top right of your iPhone. Settings opens before you give SwimCharts access to Health, so you can look around first. The settings that shape your swim data only appear once you have.
+Tap the gear button, top right. Settings opens before you give SwimCharts access to Health, so you can look around first. The settings that shape your swim data appear once you have.
 
-- Default pool length — the size SwimCharts assumes when a swim doesn't say which pool it was in. Pick from the usual metre and yard sizes. If you change pools over the years, SwimCharts remembers the date of each change. Older swims are still measured against the pool you actually swam in.
-- Record start date — SwimCharts shows your whole history by default. To start from a later date, turn on Start from custom date and pick the day. Earliest record gives you the date of your first swim, or tells you why it can't. Tap it to try again. Your start date applies on your Watch as well.
-- Distance units — metric (metres and kilometres) or imperial (yards and miles). This only changes how distances are written. Your times, calories, strokes and SWOLF scores stay as they are. So do pool lengths, which are names rather than measurements. Your Watch follows the same setting, and the change happens the moment you tap it.
-- Background image — choose the pool behind your reports, and whether it moves. Your Watch follows this too.
-- Health data access — opens the Health app. That's where you choose what SwimCharts can read.
+- Default pool length — the size assumed when a swim doesn't say which pool it was in. Change pools over the years and SwimCharts remembers each change, so older swims stay measured against the pool you actually swam in.
+- Record start date — your whole history shows by default. Turn on Start from custom date to begin later. Earliest record finds the date of your first swim, or tells you why it can't. Your start date applies on your Watch too.
+- Distance units — metric or imperial. This changes how distances are written, nothing else. Pool lengths keep their names. Your Watch follows.
+- Background image — choose the pool behind your reports, and whether it moves. Your Watch follows.
+- Health data access — opens the Health app, where you choose what SwimCharts can read.
 - About this app, User guide and Privacy notice — you're reading one of them.
 
-## When something goes wrong
+## If something goes wrong
 
-The first time you open SwimCharts, it explains why it needs your Health swim data and asks for permission.
+The first time you open SwimCharts, it explains why it needs your swim data and asks for permission.
 
-Sometimes it can't show your swims. You haven't given permission yet, nothing is recorded, or it can't read Health. You get a short message about what to do, and a Try again button.
+Sometimes it can't show your swims. You haven't given permission, nothing is recorded, or Health can't be read. You get a short message about what to do, and a Try again button.
 
-The calendar and the window switcher disappear, because there would be nothing behind them to reach. The gear button stays, so Settings is always a tap away.
+The calendar and the window switcher disappear, since there would be nothing behind them. The gear button stays, so Settings is always a tap away.
 
 ## Your privacy
 
-SwimCharts reads your swim history straight from Apple Health, and only reads it. It never changes anything in Health. Nothing leaves your devices. The full Privacy notice is in Settings.
+SwimCharts reads your swim history from Apple Health, and only reads it. It does not change anything in Health. Your swim data stays on your devices. The full Privacy notice is in Settings.

@@ -107,9 +107,9 @@ The top of the SwimCharts page is a button: the app's icon and the words *Get Sw
 Apple's App Store* in a white rounded box, in the main column with everything else. The whole box
 is the link, so there is one link rather than two next to each other.
 
-**Where it points is one line of front matter**: `app_store:` in `swimcharts/index.html`. It is
-empty until the app is on sale, so the button currently goes nowhere; filling that line in is the
-whole change.
+**Where it points is one line of front matter**: `app_store:` in `swimcharts/index.html`. The
+button and the first item in the list at the foot of the page both read it, so there is still only
+one address to fill in. It is empty until the app is on sale, so both currently go nowhere.
 
 The box is the one component with a local stylesheet (above). The icon inside it is drawn by
 `tools/site-app-icon.py` in the SwimCharts repository from the icon the app actually ships, so the

@@ -3,8 +3,9 @@ layout: main
 title: Apps by Marek Kultys | SwimCharts
 headline: SwimCharts
 description: SwimCharts reads your swims from Apple Health and shows them as charts worth looking at, on Apple Watch and iPhone.
-# The App Store address, once there is one. The button at the top of the page is the link,
-# so filling this one line in is the whole change.
+# The App Store address, once there is one. The button at the top of the page and the first
+# item in the list at the bottom both point here, so filling this one line in is the whole
+# change.
 app_store:
 stylesheet: /css/app-store-button.css
 ---
@@ -120,9 +121,10 @@ stylesheet: /css/app-store-button.css
    <div class="container">
       <div class="container-two-thirds shift">
          <ol>
-            <li><a href="/swimcharts/privacy/">Privacy notice</a></li>
+            <li><a href="{{ page.app_store }}">Get on App Store</a></li>
             <li><a href="/swimcharts/guide/">User guide</a></li>
-            <li><a href="{{ site.data.mk.home }}/contact/">Contact</a></li>
+            <li><a href="/swimcharts/privacy/">Privacy notice</a></li>
+            <li><a href="{{ site.data.mk.home }}/contact/">Contact developer</a></li>
          </ol>
       </div>
    </div>

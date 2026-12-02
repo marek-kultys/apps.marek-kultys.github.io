@@ -1,3 +1,9 @@
-<div class="container">
+{%- comment -%}
+   `divider-row` carries no styling of its own. It exists so the main site's stylesheet can
+   say "the first heading after a divider" and zero the section gap there -- a rule is
+   already a section break, so the 77px gap landing on top of one reads as a hole rather
+   than a rhythm. Same include as marekkultys.com. See SECTION RHYTHM in its styles.scss.
+{%- endcomment -%}
+<div class="container divider-row">
    <span class="divider"></span>
 </div>

@@ -8,9 +8,22 @@ description: Apps designed and built by Marek Kultys.
    <div class="container">
       <div class="container-two-thirds shift">
          {% for app in site.data.apps %}
-         <div class="entry">
+         {%- comment -%}
+            `opening` marks the first app only. It sits directly under the divider, where
+            the main stylesheet's 77px section gap would land on top of the divider's own
+            35px and read as a hole. `.entry.opening` zeroes the top margin of whatever
+            comes first in the block. Driven by forloop.first so it follows the top of the
+            list rather than a hard-coded position. The listings on marekkultys.com carry
+            the same marker.
+         {%- endcomment -%}
+         <div class="entry{% if forloop.first %} opening{% endif %}">
             <h3><a href="{{ app.link }}">{{ app.name }}</a></h3>
-            {% if app.status %}<h4>{{ app.status }}</h4>{% endif %}
+            {%- comment -%}
+               `t-meta` rather than an h4. The two take identical type, but the air above
+               and below the line comes from `.entry .t-meta` -- a class selector, which an
+               h4 can never match, so an h4 sits tight against both its neighbours.
+            {%- endcomment -%}
+            {% if app.status %}<div class="t-meta">{{ app.status }}</div>{% endif %}
             <p>{{ app.summary }}</p>
          </div>
          {% endfor %}

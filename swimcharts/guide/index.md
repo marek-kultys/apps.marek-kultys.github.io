@@ -16,14 +16,16 @@ description: What SwimCharts shows you on Apple Watch and iPhone, and how to fin
 
 SwimCharts opens on today's swimming. The same six reports are on your Apple Watch and your iPhone.
 
+They come in this order on both devices.
+
 - Distance — how far you swam. Long swims switch to kilometres or miles.
 - Duration — your time in the water, with your fastest and slowest length, and your average.
-- SWOLF — your best score of the day, with your best and worst length, and your average. Lower is more efficient.
+- SWOLF score — your best score of the day, with your best and worst length, and your average. Lower is more efficient.
 - Swim styles — how many lengths you swam, split by stroke.
+- Stroke count — how many strokes you took, with your fastest and slowest length, and your average. Kickboard lengths are left out, and so are lengths your Watch couldn't name, because there is no rhythm to read in either.
 - Energy burnt — the calories you burned.
-- Stroke count — how many strokes you took, with your fastest and slowest length, and your average. Kickboard lengths are left out, because the Watch can't read a rhythm for them.
 
-A pool video plays behind them.
+An animated background plays behind them.
 
 ## On your Apple Watch
 
@@ -31,13 +33,14 @@ The Watch is the short view: today, and this week.
 
 ### Getting around
 
-- Swipe left or right to change report.
+- Swipe left or right to change report. A row of dots along the bottom of the screen shows how many there are and which one you are on.
 - Swipe up to see the same report for the week. Swipe down to go back.
 - Turn the Digital Crown to step back a day at a time, or a week at a time.
 
 ### The week
 
-- One bar per day. Swim styles gives you one bar, split by stroke.
+- One bar per day, on every report. On Swim styles each day's bar is split by stroke.
+- Each bar carries its own number, just past its end. SWOLF score shows one number, for your best day.
 - Your best day is picked out in sand.
 - The footer adds up or averages the week.
 - The heading spells out the dates, like "25 – 31 May 2026".
@@ -58,6 +61,7 @@ Your iPhone is the long view: any day, and any month.
 
 - All six reports at once. Scroll down through them.
 - Same numbers and bars as the Watch.
+- Pull down past the top for the next day. Push up past the bottom for the day before.
 
 ### Finding a day
 
@@ -69,7 +73,7 @@ Your iPhone is the long view: any day, and any month.
 
 - Tap Month at the bottom. Each report becomes a bar for every day.
 - Your best day is picked out in sand.
-- Swipe left or right to change report.
+- Swipe left or right to change report. Dots beside the report's name show how many there are, and it says which one you are on.
 - Pull down for the next month. Push up for the one before. You can't go past this month.
 - Month opens on whichever month you last looked at.
 
@@ -81,15 +85,15 @@ Distance still reads 0 m. Rest days count towards your averages, and it says so 
 
 ### Dots instead of bars
 
-Where there is no bar you get a dot. Its size tells you why.
+Where there is no bar you get a dot, and its size says what kind of nothing it is.
 
-- A small dot — you didn't swim.
-- A full-size dot — you swam, but this report has nothing for it. A distance you typed into Health by hand has no duration, strokes or SWOLF behind it.
+- A small dot — nothing was recorded that day. Duration, SWOLF, strokes, styles and energy all use it, and so does Distance for a day that hasn't happened yet. Days still to come are dimmed.
+- A larger dot — a zero. Only Distance has one, because a day you didn't swim is still 0 m, and that is a number rather than a gap.
 
 The wording follows the same idea.
 
 - No swim data — you didn't swim.
-- Not recorded — you swam, but this wasn't measured.
+- Not recorded — you swam, but this wasn't measured. A distance you typed into Health by hand has no duration, strokes or SWOLF behind it.
 
 ### Swim styles
 
@@ -100,7 +104,7 @@ Legends use short names: Free, Back, Breast, Fly, Kick.
 
 On a day that mixes a recorded swim with a typed-in distance, the bar shows you which part is which.
 
-### SWOLF and pool length
+### SWOLF score and pool length
 
 SWOLF only compares fairly within one pool size. A length of a 50 m pool scores about double a 25 m one.
 
@@ -123,9 +127,18 @@ Tap the gear button, top right. Settings opens before you give SwimCharts access
 - Default pool length — the size assumed when a swim doesn't say which pool it was in. Change pools over the years and SwimCharts remembers each change, so older swims stay measured against the pool you actually swam in.
 - Record start date — your whole history shows by default. Turn on Start from custom date to begin later. Earliest record finds the date of your first swim, or tells you why it can't. Your start date applies on your Watch too.
 - Distance units — metric or imperial. This changes how distances are written, nothing else. Pool lengths keep their names. Your Watch follows.
-- Background image — choose the pool behind your reports, and whether it moves. Your Watch follows.
+- Background image — choose the pool behind your reports, and whether it moves. Turn the movement off and it holds on a still frame. Older Apple Watches show a still frame whatever you choose. Your Watch follows.
 - Health data access — opens the Health app, where you choose what SwimCharts can read.
 - About this app, User guide and Privacy notice — you're reading one of them.
+
+## Accessibility
+
+- Text size — SwimCharts follows the text size you set on each device, and the reports follow it too, not just the menus and buttons. On your iPhone that includes the large accessibility sizes. On your Watch it stops just before them, because a chart that dense can't hold its shape at that size.
+- VoiceOver — you can read and drive the whole app with the screen reader. It hands you a screen a step at a time, and the controls come before the contents: which window, then which period, then which report, then that report itself. Charts drawn to be looked at are not stops along the way.
+- Reduce Motion — your background stops moving and holds on a still frame. Nothing else in SwimCharts moves on its own.
+- Reduce Transparency — the only see-through surfaces in the app are Apple's own controls, and they follow the setting.
+
+Two things are worth saying plainly. The small buttons at the top of the iPhone screen are below the size Apple recommends. And at the very largest text sizes on the iPhone, some report text overlaps or gets cut off.
 
 ## If something goes wrong
 

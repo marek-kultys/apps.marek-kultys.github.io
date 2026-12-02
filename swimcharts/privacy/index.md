@@ -45,9 +45,11 @@ On the iPhone, SwimCharts reads Apple Health each time it needs data, and does n
 - Your default pool length, and the dates on which you changed it.
 - Your record start date.
 - Your distance units.
-- Your background image.
+- Your background image, and whether it moves.
 
 Some of these are passed to the Watch so both devices show the same thing, along with a yes or no for whether any swims are recorded at all. Without that, a newly installed Watch app cannot distinguish an empty history from one held on the iPhone. Swim data itself is not passed between the devices.
+
+One more thing is worth saying about the record of your pool length changes. If SwimCharts ever cannot read it, it keeps the unreadable version instead of writing over it, so the problem can be looked into. That copy holds nothing you have not already told the app: the pool lengths you entered and the dates you entered them. It stays until you delete SwimCharts.
 
 ## What SwimCharts does not do
 
@@ -76,4 +78,4 @@ This policy may change as the app changes. The version and date below tell you w
 
 Questions about this policy can be sent to the developer at marek.kultys@gmail.com.
 
-Version 0.23 — 14 November 2026.
+Version 0.25 — 1 December 2026.

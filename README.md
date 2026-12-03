@@ -52,9 +52,10 @@ repository, which says where each measurement comes from. Screenshots are captur
 Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
 
 The SwimCharts **poster** on the home page is made the same way, from a week of swimming that never
-happened — `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. The whole recipe, including
-why Reduce Motion is turned on to take it, is written at the top of `PosterSampleData.swift` in the
-SwimCharts repository.
+happened — `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the
+chart is the app's own background, captured a frame at a time and written back out as one loop by
+`tools/site-animation.py` in the SwimCharts repository. The whole recipe is at the top of
+`PosterSampleData.swift` there, and the tool checks every frame before it writes anything.
 
 Stills are PNG and the moving ones are animated WebP, because both need the transparent canvas and
 the rounded corners. GIF was tried and banded the water; H.264 has no transparency at all.

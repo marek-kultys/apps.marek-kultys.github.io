@@ -25,6 +25,18 @@ description: Apps designed and built by Marek Kultys.
             {%- endcomment -%}
             {% if app.status %}<div class="t-meta">{{ app.status }}</div>{% endif %}
             <p>{{ app.summary }}</p>
+            {%- comment -%}
+               One picture of the app, linked to its page, so the image is a second way in
+               rather than decoration beside the name. Optional: an app with no `poster` in
+               `_data/apps.yml` lists as text and nothing here changes.
+
+               No width or height attribute, and no sizing rule -- the picture is sized by the
+               transparent canvas it was drawn on, exactly as the screenshots on the app pages
+               are. `.entry img` in the main stylesheet gives it the air above and below.
+            {%- endcomment -%}
+            {% if app.poster %}
+            <a href="{{ app.link }}" class="image-link"><img src="{{ app.poster }}" class="shadow" loading="lazy" alt="{{ app.poster_alt }}"></a>
+            {% endif %}
          </div>
          {% endfor %}
       </div>

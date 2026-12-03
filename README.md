@@ -29,6 +29,11 @@ No analytics, and no third-party script of any kind.
 A page one level below an app also sets `parent_name` and `parent_link`, which adds that step to
 the breadcrumb.
 
+An entry may also carry a **`poster`** and a **`poster_alt`**: one picture of the app, shown on the
+home page under the summary and linked to its page. It is optional — an app without one lists as
+text. The file lives in that app's own `img/` folder with the rest of its pictures, and is sized by
+its transparent canvas like everything else here, so it needs no rule of its own.
+
 ## Images
 
 They live beside the page that shows them, in `swimcharts/img/`.
@@ -45,6 +50,11 @@ this — half the column for the Watch, three fifths for the phone.
 The device bodies around the screenshots are drawn by `tools/device-chrome.py` in the SwimCharts
 repository, which says where each measurement comes from. Screenshots are captured on Apple Watch
 Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
+
+The SwimCharts **poster** on the home page is made the same way, from a week of swimming that never
+happened — `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. The whole recipe, including
+why Reduce Motion is turned on to take it, is written at the top of `PosterSampleData.swift` in the
+SwimCharts repository.
 
 Stills are PNG and the moving ones are animated WebP, because both need the transparent canvas and
 the rounded corners. GIF was tried and banded the water; H.264 has no transparency at all.

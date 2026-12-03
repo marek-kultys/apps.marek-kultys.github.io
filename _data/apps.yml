@@ -2,6 +2,10 @@
 # here plus a folder — no page to edit by hand.
 #
 # status: shown next to the name. Leave it out once an app is simply released.
+#
+# poster: one picture of the app, under the summary and linked to its page. Optional — an app
+# without one lists as text. It lives in the app's own img folder with the rest of its pictures,
+# and poster_alt says what it shows, the same as every other image on the site.
 
 - name: SwimCharts
   link: /swimcharts/
@@ -9,3 +13,8 @@
   summary: >
     Reads your swims from Apple Health and shows them as charts worth looking at,
     on Apple Watch and iPhone. Designed for pool swimming.
+  poster: /swimcharts/img/watch-week-swim-styles.png
+  poster_alt: >-
+    SwimCharts on Apple Watch showing a week of swim styles: five swim days between 300 and
+    1,100 metres, two rest days drawn as dots, and every bar divided into coloured segments
+    for freestyle, breaststroke, backstroke, butterfly and unrecognised strokes.

@@ -56,6 +56,8 @@ happened — `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves
 chart is the app's own background, captured a frame at a time and written back out as one loop by
 `tools/site-animation.py` in the SwimCharts repository. The whole recipe is at the top of
 `PosterSampleData.swift` there, and the tool checks every frame before it writes anything.
+Its canvas gives it **five eighths of the column**, wider than the half a Watch takes on the
+app page, because it is the only picture on the home page.
 
 Stills are PNG and the moving ones are animated WebP, because both need the transparent canvas and
 the rounded corners. GIF was tried and banded the water; H.264 has no transparency at all.

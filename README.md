@@ -58,9 +58,11 @@ chart is the app's own background, captured a frame at a time and written back o
 `PosterSampleData.swift` there, and the tool checks every frame before it writes anything.
 Its canvas gives it **five eighths of the column**, wider than the half a Watch takes on the
 app page, because it is the only picture on the home page. The artwork inside that canvas is drawn
-**half again as large as it is shown**, so a Retina screen shrinks it rather than stretching it —
-stretching is what makes small white type look blocky. That is the tool's `--scale`, and the two
-stills on the app page predate it.
+**at the size the widest column actually asks for**: `.outer-container` stops at 1620 px, which
+leaves this picture 689 points, and a Retina screen turns that into 1,378 pixels. Draw the canvas
+narrower than that and the browser stretches it, which is what makes small white type look blocky.
+That is the tool's `--scale`, measured against that number rather than guessed, and the two stills
+on the app page predate it.
 
 Stills are PNG and the moving ones are animated WebP, because both need the transparent canvas and
 the rounded corners. GIF was tried and banded the water; H.264 has no transparency at all.

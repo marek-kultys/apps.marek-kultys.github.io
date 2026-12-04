@@ -51,10 +51,14 @@ The device bodies around the screenshots are drawn by `tools/device-chrome.py` i
 repository, which says where each measurement comes from. Screenshots are captured on Apple Watch
 Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
 
-The SwimCharts **poster** on the home page is made the same way, from a week of swimming that never
-happened — `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the
-chart is the app's own background, captured a frame at a time and written back out as one loop by
-`tools/site-animation.py` in the SwimCharts repository. The whole recipe is at the top of
+The SwimCharts **poster** on the home page is made from a week of swimming that never happened —
+`SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the chart is
+the app's own background, one frame at a time, written back out as a single loop by
+`tools/site-animation.py` in the SwimCharts repository. Its frames are **not screenshots**. A
+44 mm watch screen is 368 pixels wide and this page draws it at 678, so the app is asked to draw
+its own screen at three times the size instead, and the picture is shrunk to fit — which is the
+direction that keeps edges. The clock is the exception: watchOS draws it, not the app, so it is
+laid in from one ordinary screenshot and is the one soft thing in the picture. The whole recipe is at the top of
 `PosterSampleData.swift` there, and the tool checks every frame before it writes anything.
 Its canvas gives it **five eighths of the column**, wider than the half a Watch takes on the
 app page, because it is the only picture on the home page. The artwork inside that canvas is drawn

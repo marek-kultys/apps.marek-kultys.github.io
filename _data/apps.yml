@@ -11,8 +11,7 @@
   link: /swimcharts/
   status: In development
   summary: >
-    Reads your swims from Apple Health and shows them as charts worth looking at,
-    on Apple Watch and iPhone. Designed for pool swimming.
+    Read your swims from Apple Health and visualise them as charts worth looking at. Track your workouts and measure performance on Apple Watch and iPhone. Designed for pool swimming.
   poster: /swimcharts/img/watch-week-swim-styles.webp
   poster_alt: >-
     SwimCharts on Apple Watch showing a week of swim styles: four swim days between 550 and

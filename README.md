@@ -29,6 +29,11 @@ No analytics, and no third-party script of any kind.
 A page one level below an app also sets `parent_name` and `parent_link`, which adds that step to
 the breadcrumb.
 
+An entry may also carry a **`poster`** and a **`poster_alt`**: one picture of the app, shown on the
+home page under the summary and linked to its page. It is optional — an app without one lists as
+text. The file lives in that app's own `img/` folder with the rest of its pictures, and is sized by
+its transparent canvas like everything else here, so it needs no rule of its own.
+
 ## Images
 
 They live beside the page that shows them, in `swimcharts/img/`.
@@ -45,6 +50,23 @@ this — half the column for the Watch, three fifths for the phone.
 The device bodies around the screenshots are drawn by `tools/device-chrome.py` in the SwimCharts
 repository, which says where each measurement comes from. Screenshots are captured on Apple Watch
 Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
+
+The SwimCharts **poster** on the home page is made from a week of swimming that never happened —
+`SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the chart is
+the app's own background, one frame at a time, written back out as a single loop by
+`tools/site-animation.py` in the SwimCharts repository. Its frames are **not screenshots**. A
+44 mm watch screen is 368 pixels wide and this page draws it at 678, so the app is asked to draw
+its own screen at three times the size instead, and the picture is shrunk to fit — which is the
+direction that keeps edges. The clock is the exception: watchOS draws it, not the app, so it is
+laid in from one ordinary screenshot and is the one soft thing in the picture. The whole recipe is at the top of
+`PosterSampleData.swift` there, and the tool checks every frame before it writes anything.
+Its canvas gives it **five eighths of the column**, wider than the half a Watch takes on the
+app page, because it is the only picture on the home page. The artwork inside that canvas is drawn
+**at the size the widest column actually asks for**: `.outer-container` stops at 1620 px, which
+leaves this picture 689 points, and a Retina screen turns that into 1,378 pixels. Draw the canvas
+narrower than that and the browser stretches it, which is what makes small white type look blocky.
+That is the tool's `--scale`, measured against that number rather than guessed, and the two stills
+on the app page predate it.
 
 Stills are PNG and the moving ones are animated WebP, because both need the transparent canvas and
 the rounded corners. GIF was tried and banded the water; H.264 has no transparency at all.

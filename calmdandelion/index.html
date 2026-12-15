@@ -1,0 +1,134 @@
+---
+layout: main
+title: Apps by Marek Kultys | Calm Dandelion
+headline: Calm Dandelion
+description: Calm Dandelion helps children breathe through their big feelings, on iPhone, iPad and Apple Watch.
+# The App Store address, once there is one. The button at the top of the page and the first
+# item in the list at the bottom both point here, so filling this one line in is the whole
+# change.
+app_store:
+stylesheet: /css/app-store.css
+---
+{%- comment -%}
+   The pictures are renders, not simulator screenshots: tools/site-screens.py in the
+   quick-dandelion repository redraws the app's screens from its own drawing code and numbers,
+   with Nunito standing in for SF Pro Rounded. Re-run it after retuning the animation, or
+   replace them with simulator captures on the same devices as SwimCharts.
+{%- endcomment -%}
+<section>
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <a href="{{ page.app_store }}" class="app-store-button">
+            <img src="/calmdandelion/img/app-icon.png" alt="The Calm Dandelion app icon: a dandelion drawn by hand in black ink on pale paper, a round head of seeds on a thin stem.">
+            <p>Get Calm Dandelion on the App Store</p>
+         </a>
+      </div>
+   </div>
+
+   {% include divider.html %}
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <p>
+            When feelings get big, a long, slow breath out helps. Calm Dandelion turns that breath
+            into play. A dandelion grows on the screen while your child breathes in, and as they
+            breathe out slowly, its seeds float away.
+         </p>
+         <p>
+            There are four ways to start. 10×, 3× and 1× are guided: that many breaths back to
+            back, at a steady pace, with a gentle vibration through every breath out and a small
+            counter showing which breath you are on. Blow listens instead. The seeds fly while your
+            child blows towards the microphone and wait when they stop, so a long, steady breath
+            is what clears the flower.
+         </p>
+         <p>
+            It is made for children aged about 4 to 10, including those who can't read yet: big
+            buttons, almost no words, and nothing to set up. It works on iPhone and iPad, and on
+            Apple Watch on its own, where a breath keeps going when the wrist drops.
+         </p>
+         <p>
+            Calm Dandelion has no accounts, no ads and no tracking, and never goes online. Blow
+            listens on the device and keeps nothing: sound is never recorded or saved. It is
+            calming play and breathing practice, not a medical device.
+         </p>
+      </div>
+   </div>
+
+   {% include divider.html %}
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/calmdandelion/img/phone-home.png" class="shadow" loading="lazy" alt="Calm Dandelion on iPhone: the title and the line 'breathe through your big feelings' above a faint dandelion drawn in thin lines, with four outlined buttons along the bottom reading 10×, 3×, 1× and Blow, the last with a microphone.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               iPhone, the home screen. Three guided runs, and Blow, which listens through the
+               microphone.
+            </h4>
+         </div>
+      </div>
+   </div>
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/calmdandelion/img/phone-breathing.webp" class="shadow" loading="lazy" alt="Calm Dandelion on iPhone during one guided breath: a thin stem grows up from the bottom of the screen and the dandelion head blooms at the top of it, then its seeds drift away up and to the right until only the stem is left, and the picture fades. The words '1 out of 1' sit at the bottom.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               iPhone, one guided breath. Breathe in while the stem grows, and out while the seeds
+               float away. A gentle vibration keeps the pace.
+            </h4>
+         </div>
+      </div>
+   </div>
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/calmdandelion/img/watch-home.png" class="shadow" loading="lazy" alt="Calm Dandelion on Apple Watch: the title over a faint dandelion, and four outlined buttons in two rows, 10× and 3× above, 1× and Blow with its microphone below.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               Apple Watch, the same four choices on the wrist.
+            </h4>
+         </div>
+      </div>
+   </div>
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <div class="block-margin">
+            <img src="/calmdandelion/img/watch-breathing.webp" class="shadow" loading="lazy" alt="Calm Dandelion on Apple Watch during one guided breath: the stem grows, the dandelion blooms, and its seeds drift away up and to the right. A small X sits in the top left corner and '1 out of 1' at the bottom.">
+         </div>
+      </div>
+      <div class="container-one-third shift-back">
+         <div class="caption-margin">
+            <h4 class="caption">
+               Apple Watch, the same breath. Taps on the wrist pace the breath out, and it keeps
+               going with the wrist lowered.
+            </h4>
+         </div>
+      </div>
+   </div>
+
+   {% include divider.html %}
+
+   <div class="container">
+      <div class="container-two-thirds shift">
+         <ol>
+            <li><a href="{{ page.app_store }}" class="image-link"><img src="/calmdandelion/img/app-store-badge.svg" class="app-store-badge" alt="Download on the App Store"></a></li>
+            <li><a href="/calmdandelion/guide/">User guide</a></li>
+            <li><a href="/calmdandelion/privacy/">Privacy notice</a></li>
+            <li><a href="{{ site.data.mk.home }}/contact/">Contact developer</a></li>
+         </ol>
+      </div>
+   </div>
+</section>

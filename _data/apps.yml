@@ -18,3 +18,15 @@
     950 metres, three rest days drawn as dots. One bar is a single colour for a day swum in
     one stroke, the rest are divided into segments for freestyle, backstroke, breaststroke
     and butterfly. The pool behind the chart moves.
+
+- name: Calm Dandelion
+  link: /calmdandelion/
+  status: In development
+  summary: >
+    Helps children breathe through their big feelings. A dandelion grows while they breathe in,
+    and its seeds float away as they breathe out slowly. On iPhone, iPad and Apple Watch.
+  poster: /calmdandelion/img/poster-watch-breathing.webp
+  poster_alt: >-
+    Calm Dandelion on Apple Watch during one guided breath: a thin stem grows up the screen, the
+    dandelion blooms at the top, and its seeds drift away up and to the right until only the stem
+    is left. The picture moves.

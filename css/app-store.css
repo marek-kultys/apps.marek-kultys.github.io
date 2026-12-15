@@ -1,5 +1,5 @@
-/* The only stylesheet this site has of its own. It covers the two App Store links on the
- * SwimCharts page and nothing else.
+/* The only stylesheet this site has of its own. It covers the two App Store links on each
+ * app's page (SwimCharts, Calm Dandelion) and nothing else.
  *
  * Everything else comes from marekkultys.com/css/styles.css. A rule only belongs here if it
  * could not be built from the classes that already exist there.

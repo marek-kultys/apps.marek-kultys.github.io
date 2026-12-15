@@ -36,7 +36,7 @@ its transparent canvas like everything else here, so it needs no rule of its own
 
 ## Images
 
-They live beside the page that shows them, in `swimcharts/img/`.
+They live beside the page that shows them, in `swimcharts/img/` and `calmdandelion/img/`.
 
 **Never give an `img` a `width` or `height` attribute.** They are presentational hints, and the
 main stylesheet sets `width` but not `height` — so only the height hint survives and the picture
@@ -86,6 +86,18 @@ At the bottom of the page is Apple's *Download on the App Store* badge.
 it**, and keep to the rules there, since nothing checks them: at least 40 px tall, clear space
 around it of a quarter its height, one badge per layout, and never the Apple logo standing in for
 the word Apple. The stylesheet sets its size and nothing else.
+
+## The Calm Dandelion pictures are renders
+
+The Calm Dandelion screens are **drawn, not captured**: `tools/site-screens.py` in the
+quick-dandelion repository re-traces the app's own drawing code with its own numbers, so the
+dandelion, its timing and the layout match the app, with Nunito standing in for SF Pro Rounded and
+hand-drawn versions of the three SF Symbols. Its two moving pictures (and the home page poster) are
+one 1× breath each, which loops cleanly and keeps the files near 1–2 MB. Re-run the tool after
+retuning the animation, or swap in simulator captures on the same two devices as SwimCharts.
+
+Its privacy notice and user guide are **not generated**: they are the words of the matching pages
+inside the app (`SettingsCopy.swift`), copied by hand. Change the app first, then copy.
 
 ## The SwimCharts reading pages are generated
 

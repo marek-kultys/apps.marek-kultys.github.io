@@ -1,0 +1,49 @@
+---
+# The same words as Settings → User manual inside the app, which are the source:
+# QuickDandelion/Shared/SettingsCopy.swift (manualPage) in the quick-dandelion repository.
+# Change them there first, then copy the change here.
+layout: document
+title: Apps by Marek Kultys | Calm Dandelion user guide
+headline: User guide
+parent_name: Calm Dandelion
+parent_link: /calmdandelion/
+description: How to use Calm Dandelion on iPhone, iPad and Apple Watch — the guided breaths, Blow, and tips for parents.
+---
+
+Choose a button on the main screen to start: 10×, 3×, 1× or Blow. Every breath begins the same way — the dandelion's stem grows: breathe in.
+
+## 10×, 3× and 1× — guided breaths
+
+Breathe in while the dandelion's stem grows. When the flower is full, breathe out slowly while the seeds float away. The phone or Watch gently vibrates during each out-breath to help keep the pace (most iPads can't vibrate, so there it's the dandelion alone).
+
+1× is one breath, 3× is three in a row, and 10× is ten in a row (just over a minute). A small counter at the bottom of the screen shows which breath you're on — "2 out of 3", for example. Between breaths, the old stem fades as the new one grows.
+
+When the last breath ends, the dandelion fades and the app returns to the main screen by itself.
+
+## Blow
+
+The Blow button has a microphone on it, because it listens. Breathe in while the stem grows and "Blow gently" appears. Then blow gently and steadily towards the microphone — at the bottom of the iPhone, or on the side of the Watch. The seeds fly while you blow and wait when you stop, so a long, steady breath clears the dandelion.
+
+On iPhone and iPad, tap Again to play once more or Back to return. On the Watch, the app returns to the main screen by itself a few seconds after the dandelion is cleared.
+
+The first time, the app asks to use the microphone. If microphone access is off, Blow says so — the 10×, 3× and 1× breaths still work.
+
+## Stopping
+
+Tap the X in the top-left corner at any time to stop and go back to the main screen.
+
+## During a breath
+
+The screen stays on for the whole session, so it won't dim or lock in the middle of a breath.
+
+## Settings
+
+On iPhone and iPad, tap the cog in the top-left corner of the main screen for About this app, the privacy policy and this manual.
+
+## Apple Watch
+
+The Watch app has the same modes. The breath keeps going if your child lowers their wrist, with gentle taps during each out-breath.
+
+## Tips for parents
+
+Practise together when things are calm, so the dandelion feels familiar when it's really needed. Breathing alongside your child helps them follow the pace.

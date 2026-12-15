@@ -7,6 +7,18 @@
 # without one lists as text. It lives in the app's own img folder with the rest of its pictures,
 # and poster_alt says what it shows, the same as every other image on the site.
 
+- name: Calm Dandelion
+  link: /calmdandelion/
+  status: In development
+  summary: >
+    Calm Dandelion helps children calm down and breathe more slowly. An animated, well-paced visualisation of floating seeds supports children in regulating their breathing and calming big feelings. Co-designed with my 4-year-old daughter, Idalia.
+  poster: /calmdandelion/img/watch-week-swim-styles.webp
+  poster_alt: >-
+    SwimCharts on Apple Watch showing a week of swim styles: four swim days between 550 and
+    950 metres, three rest days drawn as dots. One bar is a single colour for a day swum in
+    one stroke, the rest are divided into segments for freestyle, backstroke, breaststroke
+    and butterfly. The pool behind the chart moves.
+
 - name: SwimCharts
   link: /swimcharts/
   status: In development
@@ -18,3 +30,4 @@
     950 metres, three rest days drawn as dots. One bar is a single colour for a day swum in
     one stroke, the rest are divided into segments for freestyle, backstroke, breaststroke
     and butterfly. The pool behind the chart moves.
+

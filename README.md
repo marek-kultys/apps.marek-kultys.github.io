@@ -91,7 +91,7 @@ the word Apple. The stylesheet sets its size and nothing else.
 
 The Calm Dandelion screens are **drawn, not captured**: `tools/site-screens.py` in the
 quick-dandelion repository re-traces the app's own drawing code with its own numbers, so the
-dandelion, its timing and the layout match the app, with Nunito standing in for SF Pro Rounded and
+dandelion, its timing and the layout match the app, in the app's own typeface (Nunito), with
 hand-drawn versions of the three SF Symbols. Its two moving pictures (and the home page poster) are
 one 1× breath each, which loops cleanly and keeps the files near 1–2 MB. Re-run the tool after
 retuning the animation, or swap in simulator captures on the same two devices as SwimCharts.

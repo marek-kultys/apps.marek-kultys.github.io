@@ -1,6 +1,12 @@
+{%- comment -%}
+   A copy of _includes/footer.html on marekkultys.com, kept identical so the two sites end the
+   same way. The one difference: the privacy link points at the main site's page by its full
+   address, since this site has no privacy page of its own (each app's privacy notice is
+   separate and linked from that app's page). If the main footer changes, copy it here again.
+{%- endcomment -%}
 <div class="container footer">
    <div class="container-two-thirds shift">
-      <h4>Designed + written + <a href="https://github.com/{{ site.data.mk.github }}" target="_blank" rel="noopener noreferrer">built</a> by <a href="{{ site.data.mk.home }}">{{ site.data.mk.author }}</a>.</h4>
-      <h4>&copy; 2011-{{ 'now' | date: "%Y" }} unless otherwise stated.</h4>
+      <div class="t-meta">Designed + written + <a href="https://github.com/marek-kultys" target="_blank" rel="noopener noreferrer" class="tooltip" data-tooltip="View on GitHub">built</a> by {{ site.data.mk.author }}.</div>
+      <div class="t-meta">&copy; 2011-{{ 'now' | date: "%Y" }} unless otherwise stated — <a href="{{ site.data.mk.home }}/privacy" class="tooltip" data-tooltip="Read the privacy page">Privacy.</a></div>
    </div>
 </div>

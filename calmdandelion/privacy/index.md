@@ -11,7 +11,7 @@ parent_link: /calmdandelion/
 description: How Calm Dandelion handles your child's privacy. The app collects nothing and never goes online.
 ---
 
-Calm Dandelion is made for children, so privacy is built in from the start. The short version: the app collects nothing.
+Calm Dandelion is made for parents to use with their children, so privacy is built in from the start. The short version: the app collects nothing.
 
 ## No data collected
 

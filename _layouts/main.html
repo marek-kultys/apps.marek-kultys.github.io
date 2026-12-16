@@ -3,6 +3,12 @@
    <head>
       <title>{{ page.title | default: site.data.mk.title }}</title>
       {% include head.html %}
+      {%- comment -%}
+         Mixpanel analytics: the main site's own include, copied byte for byte so both sites
+         report to the same project. What it collects is explained on the main site's privacy
+         page, which the footer links to. If the main site's mixpanel.html changes, copy it again.
+      {%- endcomment %}
+      {% include mixpanel.html %}
    </head>
 
    <body>

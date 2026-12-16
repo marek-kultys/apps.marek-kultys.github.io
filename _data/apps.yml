@@ -7,12 +7,20 @@
 # without one lists as text. It lives in the app's own img folder with the rest of its pictures,
 # and poster_alt says what it shows, the same as every other image on the site.
 
+- name: Calm Dandelion
+  link: /calmdandelion/
+  status: In development
+  summary: >
+    Calm Dandelion helps children breathe through their big feelings. A dandelion grows while they breathe in, and its seeds float away as they breathe out slowly. On iPhone, iPad and Apple Watch. Co-designed with my 4-year-old daughter.
+  poster: /calmdandelion/img/poster-watch-breathing.webp
+  poster_alt: >-
+    Calm Dandelion on Apple Watch during one guided breath: a thin stem grows up the screen, the dandelion blooms at the top, and its seeds drift away up and to the right until only the stem is left. The picture moves.
+
 - name: SwimCharts
   link: /swimcharts/
   status: In development
   summary: >
-    Reads your swims from Apple Health and shows them as charts worth looking at,
-    on Apple Watch and iPhone. Designed for pool swimming.
+    Read your swims from Apple Health and visualise them as charts worth looking at. Track your workouts and measure performance on Apple Watch and iPhone. Designed for pool swimming.
   poster: /swimcharts/img/watch-week-swim-styles.webp
   poster_alt: >-
     SwimCharts on Apple Watch showing a week of swim styles: four swim days between 550 and

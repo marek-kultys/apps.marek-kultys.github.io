@@ -19,7 +19,10 @@ There is one local stylesheet, `css/app-store.css`, for the two things on the Sw
 that no main-site class can do. A page opts in with `stylesheet:` in its front matter, so every
 other page still loads exactly one stylesheet.
 
-No analytics, and no third-party script of any kind.
+**Analytics are shared with marekkultys.com.** `_includes/mixpanel.html` is the main site's
+file, copied unchanged, so both sites report to the same Mixpanel project (EU servers, with
+session replay). What it collects, and how to opt out, is on the main site's privacy page, which
+the footer links to. Keep the two copies identical. Nothing else here loads a third-party script.
 
 ## Adding an app
 

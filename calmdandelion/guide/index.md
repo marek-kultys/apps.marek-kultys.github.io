@@ -24,7 +24,7 @@ When the last breath ends, the dandelion fades and the app returns to the main s
 
 The Blow button has a microphone on it, because it listens. Breathe in while the stem grows. Once the dandelion is full, "Blow gently and steadily" appears for a few seconds: blow towards the microphone — at the bottom of the iPhone, or on the side of the Watch, which listens to the room for a moment first. The seeds fly while you blow and wait when you stop, so long, steady breaths clear the dandelion.
 
-When it's empty, tap Again to play once more or Done to return to the main screen.
+A moment after the last seed lets go, tap Again to play once more or Done to return to the main screen.
 
 The first time, the app asks to use the microphone. If microphone access is off, Blow says so — the 10×, 3× and 1× breaths still work.
 

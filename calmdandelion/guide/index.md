@@ -22,7 +22,7 @@ When the last breath ends, the dandelion fades and the app returns to the main s
 
 ## Blow
 
-The Blow button has a microphone on it, because it listens. Three gentle vibrations guide you: the first means breathe in, while the stem grows; the second means blow; the third means you can stop blowing. Once the dandelion is full, "Move closer, blow gently" appears for a few seconds: come close and blow towards the microphone — at the bottom of the iPhone, or on the side of the Watch, which listens to the room for a moment first. The seeds fly while you blow and wait when you stop, so long, steady breaths clear the dandelion.
+The Blow button has a microphone on it, because it listens. Three gentle vibrations guide you: the first means breathe in, while the stem grows and "Breathe in…" shows; the second means blow; the third means you can stop blowing. (Most iPads can't vibrate: there, with VoiceOver on, two soft taps mean breathe in, then blow.) Once the dandelion is full, "Move closer, blow gently" appears for a few seconds: come close and blow towards the microphone — at the bottom of the iPhone, near the top edge on most iPads, or on the side of the Watch. The seeds fly while you blow and wait when you stop, so one long, steady breath can clear the dandelion.
 
 A moment after the last seed lets go, tap Again to play once more or Done to return to the main screen.
 

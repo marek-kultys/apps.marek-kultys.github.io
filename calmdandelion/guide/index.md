@@ -26,7 +26,7 @@ The Blow button has a microphone on it, because it listens. Three gentle vibrati
 
 A moment after the last seed lets go, tap Again to play once more or Done to return to the main screen.
 
-The first time, the app asks to use the microphone. If microphone access is off, Blow says so — the 10×, 3× and 1× breaths still work.
+The first time, the app asks to use the microphone. If microphone access is off, Blow says so and where to turn it back on — the 10×, 3× and 1× breaths still work.
 
 ## Stopping
 

@@ -36,9 +36,13 @@ Tap the X in the top-left corner at any time to stop and go back to the main scr
 
 The screen stays on for the whole session, so it won't dim or lock in the middle of a breath.
 
+## Light and dark
+
+Tap the moon in the top-left corner of the main screen to make the app dark, and the sun to make it light again. The first time, the app starts the same as the phone; after that it remembers your choice and doesn't follow the phone's own light or dark setting. The Watch has its own moon and sun, in the same place on its main screen; it starts dark.
+
 ## Settings
 
-On iPhone, tap the cog in the top-left corner of the main screen for About this app, the privacy policy and this manual.
+On iPhone, tap the cog in the top-right corner of the main screen for About this app, the privacy policy and this manual.
 
 ## Apple Watch
 

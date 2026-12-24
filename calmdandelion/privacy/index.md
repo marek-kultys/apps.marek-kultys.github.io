@@ -15,7 +15,7 @@ Calm Dandelion is made for parents to use with their children, so privacy is bui
 
 ## No data collected
 
-The app does not collect, store or share any personal information — about your child, about you, or about how the app is used.
+The app does not collect, store or share any personal information — about your child, about you, or about how the app is used. The only thing it remembers is whether you chose light or dark, kept on the device itself; it never leaves the device.
 
 ## No internet connection
 
@@ -27,7 +27,7 @@ Only the Blow mode uses the microphone, and only to notice when your child is bl
 
 ## Apple Watch
 
-The Watch app works on its own and follows the same rules: nothing is collected, stored or sent.
+The Watch app works on its own and follows the same rules: nothing is collected or sent, and it remembers only its own light or dark choice.
 
 ## Changes
 

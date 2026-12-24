@@ -16,7 +16,7 @@ Choose a button on the main screen to start: 10×, 3×, 1× or Blow. Every breat
 
 Breathe in while the dandelion's stem grows. When the flower is full, breathe out slowly while the seeds float away. The phone or Watch gently vibrates during each out-breath to help keep the pace.
 
-1× is one breath, 3× is three in a row, and 10× is ten in a row (just over a minute). A small counter at the bottom of the screen shows which breath you're on — "2 out of 3", for example. Between breaths, the old stem fades as the new one grows.
+1× is one breath, 3× is three in a row, and 10× is ten in a row (about a minute and a quarter). On the first breath, words at the bottom of the screen say what to do: "Breathe in…", then "…and breathe out." From the second breath, a small counter there shows which breath you're on — "2 out of 3", for example. Between breaths, the old stem fades as the new one grows.
 
 When the last breath ends, the dandelion fades and the app returns to the main screen by itself.
 

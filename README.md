@@ -54,6 +54,13 @@ The device bodies around the screenshots are drawn by `tools/device-chrome.py` i
 repository, which says where each measurement comes from. Screenshots are captured on Apple Watch
 Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
 
+The **Calm Dandelion** pictures are not screenshots: `tools/site-screens.py` in the quick-dandelion
+repository draws them — device bodies included — by re-tracing the app with its own numbers, layout
+and Nunito type (the Liquid Glass buttons are a drawn impression). Run
+`python3 tools/check-site-values.py` there first: it says if the script no longer matches the app.
+Each device is shown once in each mode: the iPhone home light and its breath dark, the Watch home
+dark and its breath (and the home-page poster) light.
+
 The SwimCharts **poster** on the home page is made from a week of swimming that never happened —
 `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the chart is
 the app's own background, one frame at a time, written back out as a single loop by

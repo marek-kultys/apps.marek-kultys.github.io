@@ -62,6 +62,10 @@ and Nunito type (the Liquid Glass buttons are a drawn impression). Run
 `python3 tools/check-site-values.py` there first: it says if the script no longer matches the app.
 Each device is shown once in each mode: the iPhone home light and its breath dark, the Watch home
 dark and its breath (and the home-page poster) light.
+They're kept light (24-12-2026): stills are WebP (quality 88) and the moving pictures run at
+15 frames a second at WebP quality 70 — the Calm Dandelion page is about 2 MB of pictures, the
+home page's poster about 1.2 MB. Check the sizes after a redraw: an empty or half-written file
+must never be published.
 
 The SwimCharts **poster** on the home page is made from a week of swimming that never happened —
 `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the chart is

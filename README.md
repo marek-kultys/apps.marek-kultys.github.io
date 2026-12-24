@@ -20,9 +20,11 @@ that no main-site class can do. A page opts in with `stylesheet:` in its front m
 other page still loads exactly one stylesheet.
 
 **Analytics are shared with marekkultys.com.** `_includes/mixpanel.html` is the main site's
-file, copied unchanged, so both sites report to the same Mixpanel project (EU servers, with
-session replay). What it collects, and how to opt out, is on the main site's privacy page, which
-the footer links to. Keep the two copies identical. Nothing else here loads a third-party script.
+file, copied so both sites report to the same Mixpanel project (EU servers), with one
+difference: **session recording is off on this site** (`record_sessions_percent: 0`; Author,
+24-12-2026). What it collects, and how to opt out, is on the main site's privacy page, which the
+footer links to. If the main site's file changes, copy it again and keep that one line at 0.
+Nothing else here loads a third-party script.
 
 ## Adding an app
 

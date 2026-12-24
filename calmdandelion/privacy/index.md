@@ -11,7 +11,7 @@ parent_link: /calmdandelion/
 description: How Calm Dandelion handles your child's privacy. The app collects nothing and never goes online.
 ---
 
-Calm Dandelion is made for parents to use with their children, so privacy is built in from the start. The short version: the app collects nothing.
+Calm Dandelion is made for parents to use with their children, so privacy is built in from the start. This notice is about the app itself, on iPhone and Apple Watch; the app's website has its own privacy page. The short version: the app collects nothing.
 
 ## No data collected
 
@@ -19,7 +19,7 @@ The app does not collect, store or share any personal information — about your
 
 ## No internet connection
 
-The app itself never connects to the internet. There are no accounts, no advertising, no analytics and no tracking of any kind. The only link is to the app's website, under About this app — it opens in your web browser, and only if you tap it.
+The app itself never connects to the internet. In the app there are no accounts, no advertising, no analytics and no tracking of any kind. The only link is to the app's website, under About this app — it opens in your web browser, and only if you tap it.
 
 ## The microphone
 

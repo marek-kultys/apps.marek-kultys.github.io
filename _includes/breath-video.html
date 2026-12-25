@@ -1,0 +1,58 @@
+{%- comment -%}
+   One moving picture of an app, as a video with see-through edges (25-12-2026: smoother and
+   sharper than the animated WebP it replaced, and lighter).
+
+      {% include breath-video.html base="/calmdandelion/img/phone-breathing" alt="…" %}
+      Optional: style="…" for extra CSS on the video (the home page adds the air that
+      `.entry img` gives pictures in the main stylesheet).
+
+   `base` names three files, made by tools/frame-screens.py (or site-screens.py) in the
+   quick-dandelion repository:
+      base.webm        VP9 with transparency: Chrome, Firefox, Edge
+      base.mov         HEVC with transparency: Safari, and every browser on iPhone and iPad
+                       (they all use Safari's engine). Only made on a Mac.
+      base-still.webp  the first frame, shown until the video plays
+
+   Why both: the page's background is a gradient and the pictures cast a drop shadow
+   (`shadow`), so the edges have to stay transparent, and no one video format keeps them
+   transparent in every browser. Browsers that can play both would otherwise pick whichever
+   is listed first, and Safari shows a WebM's see-through parts as black — so the small script
+   below chooses by browser instead.
+
+   Like the pictures, a video loads only when it's about to scroll into view; it plays
+   silently, on a loop, inline. It's sized like the pictures: the full width of its column,
+   by its own canvas.
+{%- endcomment -%}
+<video class="shadow breath-video" muted loop playsinline preload="none"
+       poster="{{ include.base }}-still.webp"
+       data-webm="{{ include.base }}.webm" data-hevc="{{ include.base }}.mov"
+       role="img" aria-label="{{ include.alt }}"
+       style="width: 100%; height: auto;{% if include.style %} {{ include.style }}{% endif %}"></video>
+<script>
+(function () {
+   if (window.breathVideos) return;   // once per page, however many videos it has
+   window.breathVideos = true;
+   // Safari, and every browser on iPhone and iPad, says "Safari" and not "Chrome" (Chrome
+   // on iPhone says CriOS): those get the HEVC file, everything else the WebM one.
+   var webkit = /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+   function start(video) {
+      video.src = webkit ? video.dataset.hevc : video.dataset.webm;
+      var playing = video.play();
+      if (playing) playing.catch(function () {});   // e.g. Low Power Mode: the still stays
+   }
+   function setUp() {
+      var videos = document.querySelectorAll("video.breath-video");
+      if (!("IntersectionObserver" in window)) { videos.forEach(start); return; }
+      var watcher = new IntersectionObserver(function (entries) {
+         entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            watcher.unobserve(entry.target);
+            start(entry.target);
+         });
+      }, { rootMargin: "300px" });
+      videos.forEach(function (video) { watcher.observe(video); });
+   }
+   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setUp);
+   else setUp();
+})();
+</script>

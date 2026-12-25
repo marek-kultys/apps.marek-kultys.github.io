@@ -10,10 +10,10 @@ app_store:
 stylesheet: /css/app-store.css
 ---
 {%- comment -%}
-   The pictures are renders, not simulator screenshots: tools/site-screens.py in the
-   quick-dandelion repository redraws the app's screens from its own drawing code and numbers,
-   in Nunito, the app's own typeface. Re-run it after retuning the animation, or
-   replace them with simulator captures on the same devices as SwimCharts.
+   The pictures are captured from the app in the Simulator (tools/capture-screens.sh in the
+   quick-dandelion repository), or drawn from its own numbers by tools/site-screens.py there.
+   The two breaths are videos with see-through edges (_includes/breath-video.html), the home
+   screens WebP stills.
 {%- endcomment -%}
 <section>
    <!-- <div class="container">
@@ -71,7 +71,7 @@ stylesheet: /css/app-store.css
    <div class="container">
       <div class="container-two-thirds shift">
          <div class="block-margin">
-            <img src="/calmdandelion/img/phone-breathing.webp" class="shadow" loading="lazy" alt="Calm Dandelion on iPhone in dark mode, light lines on dark paper, during one guided breath: a thin stem grows up from the bottom of the screen and the dandelion head blooms at the top of it, then its seeds drift away up and to the right until only the stem is left; the empty dandelion stays a moment, then the picture fades. A round glass X sits in the top left corner. At the bottom, 'Breathe in…' shows while the stem grows, then '…and breathe out.' while the seeds float away.">
+            {% include breath-video.html base="/calmdandelion/img/phone-breathing" alt="Calm Dandelion on iPhone in dark mode, light lines on dark paper, during one guided breath: a thin stem grows up from the bottom of the screen and the dandelion head blooms at the top of it, then its seeds drift away up and to the right until only the stem is left; the empty dandelion stays a moment, then the picture fades. A round glass X sits in the top left corner. At the bottom, 'Breathe in…' shows while the stem grows, then '…and breathe out.' while the seeds float away." %}
          </div>
       </div>
       <div class="container-one-third shift-back">
@@ -102,7 +102,7 @@ stylesheet: /css/app-store.css
    <div class="container">
       <div class="container-two-thirds shift">
          <div class="block-margin">
-            <img src="/calmdandelion/img/watch-breathing.webp" class="shadow" loading="lazy" alt="Calm Dandelion on Apple Watch in light mode during one guided breath: the stem grows, the dandelion blooms, and its seeds drift away up and to the right. A round glass X sits in the top left corner. At the bottom, 'Breathe in…' shows while the stem grows, then '…and breathe out.' while the seeds float away.">
+            {% include breath-video.html base="/calmdandelion/img/watch-breathing" alt="Calm Dandelion on Apple Watch in light mode during one guided breath: the stem grows, the dandelion blooms, and its seeds drift away up and to the right. A round glass X sits in the top left corner. At the bottom, 'Breathe in…' shows while the stem grows, then '…and breathe out.' while the seeds float away." %}
          </div>
       </div>
       <div class="container-one-third shift-back">

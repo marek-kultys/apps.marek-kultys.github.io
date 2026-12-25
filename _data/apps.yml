@@ -6,13 +6,15 @@
 # poster: one picture of the app, under the summary and linked to its page. Optional — an app
 # without one lists as text. It lives in the app's own img folder with the rest of its pictures,
 # and poster_alt says what it shows, the same as every other image on the site.
+# poster_video: instead of `poster`, a moving picture: the path of its files without the ending
+# (.webm, .mov and -still.webp; see _includes/breath-video.html).
 
 - name: Calm Dandelion
   link: /calmdandelion/
   status: In development
   summary: >
     Calm Dandelion is a breathing game for big feelings. A dandelion grows while your child breathes in, and breathing out slowly sends its seeds floating away. On iPhone and Apple Watch. Co-designed with my 4-year-old daughter.
-  poster: /calmdandelion/img/poster-watch-breathing.webp
+  poster_video: /calmdandelion/img/poster-watch-breathing
   poster_alt: >-
     Calm Dandelion on Apple Watch during one guided breath: a thin stem grows up the screen, the dandelion blooms at the top, and its seeds drift away up and to the right until only the stem is left, while words at the bottom say 'Breathe in…', then '…and breathe out.'. The picture moves.
 

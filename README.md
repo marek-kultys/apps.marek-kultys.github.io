@@ -68,14 +68,16 @@ the same simple device bodies and the same file names:
   `python3 tools/check-site-values.py` there first: it says if the script no longer matches the app.
 Each device is shown once in each mode: the iPhone home light and its breath dark, the Watch home
 dark and its breath (and the home-page poster) light.
-The home screens are WebP stills (quality 88). The two breaths, and the home page's poster, are
+The Watch takes five eighths of each picture's width, the iPhone three fifths (26-12-2026), so the
+Watch's breath on the app page is the same file as the home page's poster.
+The home screens are WebP stills (quality 88). The two breaths are
 **videos with see-through edges** (25-12-2026), 30 frames a second, so they cast the same drop
 shadow over the page's gradient as the pictures do. Each is three files: `.webm` (VP9 with
 transparency) for Chrome, Firefox and Edge; `.mov` (HEVC with transparency) for Safari and every
 browser on iPhone and iPad, which only Apple's encoder makes, so only on a Mac; and
 `-still.webp`, the first frame, shown until the video plays. `_includes/breath-video.html` picks
 the right file per browser and starts each video only as it scrolls near. About 2 MB of video on
-the Calm Dandelion page in each browser, about 0.6 MB for the poster. Check the sizes after a
+the Calm Dandelion page in each browser, the Watch's part of it also the poster. Check the sizes after a
 redraw, and that every `.mov` is there before publishing: without it, Safari shows only the still.
 
 The SwimCharts **poster** on the home page is made from a week of swimming that never happened —

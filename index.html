@@ -34,7 +34,14 @@ description: Apps designed and built by Marek Kultys.
                transparent canvas it was drawn on, exactly as the screenshots on the app pages
                are. `.entry img` in the main stylesheet gives it the air above and below.
             {%- endcomment -%}
-            {% if app.poster %}
+            {% if app.poster_video %}
+            {%- comment -%}
+               A moving poster: a video with see-through edges (see _includes/breath-video.html).
+               The margins are the ones `.entry img` gives a picture in the main stylesheet,
+               which doesn't reach a video.
+            {%- endcomment -%}
+            <a href="{{ app.link }}" class="image-link">{% include breath-video.html base=app.poster_video alt=app.poster_alt style="margin-top: 2.4em; margin-bottom: 1.66em;" %}</a>
+            {% elsif app.poster %}
             <a href="{{ app.link }}" class="image-link"><img src="{{ app.poster }}" class="shadow" loading="lazy" alt="{{ app.poster_alt }}"></a>
             {% endif %}
          </div>

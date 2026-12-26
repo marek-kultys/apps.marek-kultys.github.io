@@ -56,16 +56,27 @@ The device bodies around the screenshots are drawn by `tools/device-chrome.py` i
 repository, which says where each measurement comes from. Screenshots are captured on Apple Watch
 Series 6 and iPhone 16 simulators, so the body fits the screen; recapture on the same two.
 
-The **Calm Dandelion** pictures are not screenshots: `tools/site-screens.py` in the quick-dandelion
-repository draws them — device bodies included — by re-tracing the app with its own numbers, layout
-and Nunito type (the Liquid Glass buttons are a drawn impression). Run
-`python3 tools/check-site-values.py` there first: it says if the script no longer matches the app.
+The **Calm Dandelion** pictures come from the quick-dandelion repository in one of two ways, with
+the same simple device bodies and the same file names:
+- **Captured** (needs a Mac with Xcode): `tools/capture-screens.sh <this repo>/calmdandelion/img`
+  builds the app, takes the home screens and records one 1× breath on an iPhone 16 and an Apple Watch
+  Series 6 (44 mm) simulator (the same screens as the drawn pictures), then frames them. Real Liquid Glass and real type; each run grows new
+  dandelions, so the pictures differ a little every time (that's intended). The Watch shows the
+  Mac's real time; the iPhone shows 9:41.
+- **Drawn** (no Mac): `tools/site-screens.py` re-traces the app with its own numbers, layout and
+  Nunito type (the Liquid Glass buttons are a drawn impression). Run
+  `python3 tools/check-site-values.py` there first: it says if the script no longer matches the app.
 Each device is shown once in each mode: the iPhone home light and its breath dark, the Watch home
 dark and its breath (and the home-page poster) light.
-They're kept light (24-12-2026): stills are WebP (quality 88) and the moving pictures run at
-15 frames a second at WebP quality 70 — the Calm Dandelion page is about 2 MB of pictures, the
-home page's poster about 1.2 MB. Check the sizes after a redraw: an empty or half-written file
-must never be published.
+The home screens are WebP stills (quality 88). The two breaths, and the home page's poster, are
+**videos with see-through edges** (25-12-2026), 30 frames a second, so they cast the same drop
+shadow over the page's gradient as the pictures do. Each is three files: `.webm` (VP9 with
+transparency) for Chrome, Firefox and Edge; `.mov` (HEVC with transparency) for Safari and every
+browser on iPhone and iPad, which only Apple's encoder makes, so only on a Mac; and
+`-still.webp`, the first frame, shown until the video plays. `_includes/breath-video.html` picks
+the right file per browser and starts each video only as it scrolls near. About 2 MB of video on
+the Calm Dandelion page in each browser, about 0.6 MB for the poster. Check the sizes after a
+redraw, and that every `.mov` is there before publishing: without it, Safari shows only the still.
 
 The SwimCharts **poster** on the home page is made from a week of swimming that never happened —
 `SC_SAMPLE_DATA=poster` in a debug build of the Watch app. It moves: the pool behind the chart is
@@ -103,14 +114,14 @@ it**, and keep to the rules there, since nothing checks them: at least 40 px tal
 around it of a quarter its height, one badge per layout, and never the Apple logo standing in for
 the word Apple. The stylesheet sets its size and nothing else.
 
-## The Calm Dandelion pictures are renders
+## The Calm Dandelion pictures are captured or drawn
 
-The Calm Dandelion screens are **drawn, not captured**: `tools/site-screens.py` in the
-quick-dandelion repository re-traces the app's own drawing code with its own numbers, so the
-dandelion, its timing and the layout match the app, in the app's own typeface (Nunito), with
-hand-drawn versions of the three SF Symbols. Its two moving pictures (and the home page poster) are
-one 1× breath each, which loops cleanly and keeps the files near 1–2 MB. Re-run the tool after
-retuning the animation, or swap in simulator captures on the same two devices as SwimCharts.
+The Calm Dandelion screens are either **captured** from the app in the Simulator
+(`tools/capture-screens.sh` in the quick-dandelion repository) or **drawn** by
+`tools/site-screens.py`, which re-traces the app's own drawing code with its own numbers. Either
+way the two moving pictures (and the home page poster) are one 1× breath each, from the tap to the
+end of the closing fade, timed from the app's own settings, which loops cleanly. They're videos
+(see above). Redo them after retuning the animation or changing the screens.
 
 Its privacy notice and user guide are **not generated**: they are the words of the matching pages
 inside the app (`SettingsCopy.swift`), copied by hand. Change the app first, then copy.

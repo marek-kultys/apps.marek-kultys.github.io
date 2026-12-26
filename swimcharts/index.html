@@ -121,6 +121,13 @@ stylesheet: /css/app-store.css
             <li><a href="/swimcharts/privacy/">Privacy notice</a></li>
             <li><a href="{{ site.data.mk.home }}/contact/">Contact developer</a></li>
          </ol>
+         {%- comment -%}
+            Back to the list of all apps, set a line apart from this app's own links (the main
+            stylesheet gives lists no margins, so the gap is one of the list's own lines).
+         {%- endcomment -%}
+         <ol style="margin-top: 1.66em;">
+            <li><a href="/">All apps</a></li>
+         </ol>
       </div>
    </div>
 </section>

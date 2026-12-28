@@ -1,6 +1,9 @@
 # The catalogue. The home page lists these in order, so adding an app is an entry
 # here plus a folder — no page to edit by hand.
 #
+# link: the app's own page. Optional — an app without one lists without a link: the name and
+# the poster aren't clickable.
+#
 # status: shown next to the name. Leave it out once an app is simply released.
 #
 # poster: one picture of the app, under the summary and linked to its page. Optional — an app
@@ -11,7 +14,7 @@
 
 - name: Calm Dandelion
   link: /calmdandelion/
-  status: In development
+  status: Coming soon
   summary: >
     Breathe in, the dandelion grows. Breathe out, the seeds float away. A breathing game for big feelings, made with my 4-year-old. On iPhone and Apple Watch.
   poster_video: /calmdandelion/img/watch-breathing
@@ -19,7 +22,8 @@
     Calm Dandelion on Apple Watch during one guided breath: a thin stem grows up the screen, the dandelion blooms at the top, and its seeds drift away up and to the right until only the stem is left, while words at the bottom say 'Breathe in…', then '…and breathe out.'. The picture moves.
 
 - name: SwimCharts
-  link: /swimcharts/
+  # No page for now (Author, 28-12-2026; see _config.yml): listed without a link.
+  # link: /swimcharts/
   status: In development
   summary: >
     Read your swims from Apple Health and visualise them as charts worth looking at. Track your workouts and measure performance on Apple Watch and iPhone. Designed for pool swimming.

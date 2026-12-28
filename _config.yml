@@ -23,7 +23,12 @@ kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
 
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, .bundle]
+# The SwimCharts pages (its page, user guide and privacy notice) are left out for now (Author,
+# 28-12-2026): SwimCharts stays on the home page's list, without a page of its own. Its pictures
+# stay in, for the home page's poster. To bring the pages back, take these three out of the list
+# and give SwimCharts its `link` again in _data/apps.yml.
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, .bundle,
+          swimcharts/index.html, swimcharts/guide, swimcharts/privacy]
 
 # GitHub Pages build settings — these match the main site and cannot be changed.
 lsi: false

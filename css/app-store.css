@@ -1,5 +1,5 @@
 /* The only stylesheet this site has of its own. It covers the two App Store links on each
- * app's page (SwimCharts, Calm Dandelion) and nothing else.
+ * app's page (SwimCharts, Calm Dandelion), and the size of Calm Dandelion's Watch pictures.
  *
  * Everything else comes from marekkultys.com/css/styles.css. A rule only belongs here if it
  * could not be built from the classes that already exist there.
@@ -62,4 +62,19 @@
 .app-store-badge {
    width: 234.375px;
    margin: 0.4em 0 0.9em;
+}
+
+/* ---- Calm Dandelion's Watch pictures, on wide screens -----------------------------------
+ *
+ * The Watch pictures are drawn with the Watch taking five eighths of their width, the same as
+ * the home page's poster, which suits a phone. Above the main sheet's breakpoint (960px, where
+ * the page splits into a picture column and a caption column) they looked too big, so there
+ * they take four fifths of the column: the Watch 20% smaller (Author, 28-12-2026). Below it
+ * they stay full width. The device sits at the picture's left edge, so it stays lined up with
+ * the iPhone pictures above it.
+ */
+@media screen and (min-width: 960px) {
+   .watch-picture {
+      width: 80%;
+   }
 }

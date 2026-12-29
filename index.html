@@ -17,7 +17,7 @@ description: Apps designed and built by Marek Kultys.
             the same marker.
          {%- endcomment -%}
          <div class="entry{% if forloop.first %} opening{% endif %}">
-            <h3><a href="{{ app.link }}">{{ app.name }}</a></h3>
+            <h3>{% if app.link %}<a href="{{ app.link }}">{{ app.name }}</a>{% else %}{{ app.name }}{% endif %}</h3>
             {%- comment -%}
                `t-meta` rather than an h4. The two take identical type, but the air above
                and below the line comes from `.entry .t-meta` -- a class selector, which an
@@ -40,9 +40,10 @@ description: Apps designed and built by Marek Kultys.
                The margins are the ones `.entry img` gives a picture in the main stylesheet,
                which doesn't reach a video.
             {%- endcomment -%}
-            <a href="{{ app.link }}" class="image-link">{% include breath-video.html base=app.poster_video alt=app.poster_alt style="margin-top: 2.4em; margin-bottom: 1.66em;" %}</a>
+            {% if app.link %}<a href="{{ app.link }}" class="image-link">{% endif %}{% include breath-video.html base=app.poster_video alt=app.poster_alt style="margin-top: 2.4em; margin-bottom: 1.66em;" %}{% if app.link %}</a>{% endif %}
             {% elsif app.poster %}
-            <a href="{{ app.link }}" class="image-link"><img src="{{ app.poster }}" class="shadow" loading="lazy" alt="{{ app.poster_alt }}"></a>
+            {%- comment -%} An app without a page (no `link`): the same picture, not clickable. {%- endcomment -%}
+            {% if app.link %}<a href="{{ app.link }}" class="image-link">{% endif %}<img src="{{ app.poster }}" class="shadow" loading="lazy" alt="{{ app.poster_alt }}">{% if app.link %}</a>{% endif %}
             {% endif %}
          </div>
          {% endfor %}

@@ -39,6 +39,12 @@ home page under the summary and linked to its page. It is optional — an app wi
 text. The file lives in that app's own `img/` folder with the rest of its pictures, and is sized by
 its transparent canvas like everything else here, so it needs no rule of its own.
 
+An entry without a **`link`** lists without one: its name and poster aren't clickable. That's how
+**SwimCharts** shows today (Author, 28-12-2026): on the home page's list, with its pages (the app
+page, user guide and privacy notice) left out of the site by `exclude` in `_config.yml`. Their
+files stay here, so bringing them back is two edits: take them out of `exclude`, and give the
+entry its `link: /swimcharts/` again.
+
 ## Images
 
 They live beside the page that shows them, in `swimcharts/img/` and `calmdandelion/img/`.

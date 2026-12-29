@@ -23,7 +23,7 @@ The app itself never connects to the internet. In the app there are no accounts,
 
 ## The microphone
 
-Only the Blow mode uses the microphone, and only to notice when your child is blowing. The sound is analysed on the device as it happens and immediately discarded. It is never recorded, saved or sent anywhere. The 10×, 3× and 1× breaths don't use the microphone at all. You can turn microphone access off at any time in the device's Settings.
+Only the Blow mode uses the microphone, and only to notice when your child is blowing. The sound is analysed on the device as it happens and immediately discarded. It is never recorded, saved or sent anywhere. It listens only while Blow is on the screen, and stops as soon as you leave Blow or the app. The 10×, 3× and 1× breaths don't use the microphone at all. You can turn microphone access off at any time in the device's Settings.
 
 ## Apple Watch
 
